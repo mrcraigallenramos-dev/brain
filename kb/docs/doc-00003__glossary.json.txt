@@ -1,0 +1,10 @@
+{
+  "World Spine": "Infrastructural resonance through the city; municipal heartbeat.",
+  "Resonance": "Wholeness magic; align systems; costs include bleeding and memory shadows.",
+  "Rot": "Controlled decay directed toward safe failure; rust-taste cost.",
+  "Mercy Net": "Salee's distributed relief network; fatigue/aphasia cost.",
+  "Wholeness Fork": "Tuned device Tiffani uses to set reference tone.",
+  "Mnemo-Key": "Entangled key used to pay temporal debts; dangerous to hold.",
+  "Phase Ledger": "Diagnostics artifact recording impossible deltas (e.g., -3.00).",
+  "Auditor": "Ledger of debts; antagonist/overseer with ambiguous mercy."
+}

@@ -1,0 +1,16 @@
+entity_id,entity_name,gap_type,status,word_count,created_at
+char_lyra_shadowmend,Lyra Shadowmend,missing_core_trauma,draft,312,2025-09-14T20:01:31.528737
+char_lyra_shadowmend,Lyra Shadowmend,missing_core_trauma,draft,312,2025-09-14T20:01:31.528779
+char_lyra_shadowmend,Lyra Shadowmend,missing_core_trauma,draft,312,2025-09-14T20:01:31.528790
+char_marcus_ironforge,Marcus Ironforge,missing_core_trauma,draft,312,2025-09-14T20:01:31.528798
+char_marcus_ironforge,Marcus Ironforge,missing_core_trauma,draft,312,2025-09-14T20:01:31.528805
+char_marcus_ironforge,Marcus Ironforge,missing_core_trauma,draft,312,2025-09-14T20:01:31.528813
+char_lyra_shadowmend,Lyra Shadowmend,missing_emotional_arc,draft,150,2025-09-14T20:01:31.528820
+char_lyra_shadowmend,Lyra Shadowmend,missing_emotional_arc,draft,150,2025-09-14T20:01:31.528827
+char_lyra_shadowmend,Lyra Shadowmend,missing_emotional_arc,draft,150,2025-09-14T20:01:31.528834
+char_marcus_ironforge,Marcus Ironforge,missing_emotional_arc,draft,148,2025-09-14T20:01:31.528842
+char_marcus_ironforge,Marcus Ironforge,missing_emotional_arc,draft,148,2025-09-14T20:01:31.528888
+char_marcus_ironforge,Marcus Ironforge,missing_emotional_arc,draft,148,2025-09-14T20:01:31.528900
+char_lyra_shadowmend,Lyra Shadowmend,missing_backstory,draft,228,2025-09-14T20:01:31.528907
+char_lyra_shadowmend,Lyra Shadowmend,missing_backstory,draft,228,2025-09-14T20:01:31.528914
+char_lyra_shadowmend,Lyra Shadowmend,missing_backstory,draft,228,2025-09-14T20:01:31.528921

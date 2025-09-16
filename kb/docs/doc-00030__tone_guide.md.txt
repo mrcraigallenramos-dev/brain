@@ -1,0 +1,139 @@
+# Tone & Style Guide - Confluence Chronicles
+
+## Genre: Grimdark Romantasy/Gearpunk
+
+### Core Tone Principles
+
+**Grimdark Elements (Required)**
+- Dark atmosphere with real consequences for actions
+- Morally complex characters facing impossible choices
+- Power comes with genuine, personal costs
+- Hope exists but is hard-won and fragile
+- Violence and conflict have emotional weight
+
+**Romantasy Elements (Required)**
+- Romantic tension woven into character development
+- Emotional intimacy balanced with external conflict  
+- Relationships drive character growth and plot
+- Romantic elements enhance rather than distract from main story
+- Sensual undertones without explicit content
+
+**Gearpunk Elements (World-specific)**
+- Technology blended with magic (crystals, artifacts)
+- Industrial fantasy with steam/gear aesthetics
+- Magic has mechanical/scientific aspects
+- Urban fantasy elements in major cities
+
+### Language Guidelines
+
+**Preferred Vocabulary**
+- **Dark Atmosphere:** shadow, corruption, twist, writhe, consume, scar, wound, haunted
+- **Danger/Consequences:** risk, cost, price, sacrifice, toll, burden, weight
+- **Romantic Tension:** yearning, hunger, desperate, burning, forbidden, torn
+- **Power/Magic:** force, energy, binding, ritual, ancient, channeling, resonance
+- **Emotional Depth:** ache, longing, shattered, healing, vulnerable, fierce
+
+**Avoid/Minimize**
+- Overly cheerful: happy, joyful, delighted, pleased, comfortable
+- Generic fantasy: magical realm, chosen one, ancient prophecy, mystical power
+- Bland descriptions: nice, good, bad, big, small, pretty
+- Childish language: silly, funny, cute, adorable
+
+### Canonical Lexicon Integration
+
+Always incorporate world-specific terms:
+- **Locations:** Shadow Realm, Arcane Sanctum, Iron Peaks, Goldenhaven, Elderwick
+- **Magic Systems:** Vitaflow, dimensional resonance, shadow corruption
+- **Artifacts:** Crystal of Eternal Light, Stormbreaker
+- **Organizations:** Iron Guard, Golden Guard, Moonguard Rangers
+- **Concepts:** shadow stains, dimensional slipping, light alignment
+
+### Character Voice Guidelines
+
+**Character Development**
+- Every character has defining trauma that shapes current behavior
+- Internal conflicts drive external actions
+- Relationships are complex, layered, sometimes contradictory
+- Growth comes through confronting fears and past wounds
+- Heroism is earned through sacrifice and difficult choices
+
+**Dialogue Tone**
+- Subtext and implication over direct statement
+- Emotional restraint with moments of vulnerability
+- Conflict beneath surface politeness
+- Regional/cultural speech patterns where appropriate
+- Romantic tension through word choice and timing
+
+### Scene Construction
+
+**Atmosphere Building**
+- Every scene needs emotional weight
+- Physical environment reflects internal state
+- Sensory details ground fantastical elements
+- Foreshadowing through environmental details
+- Contrast light/dark, hope/despair, safety/danger
+
+**Conflict Integration**
+- Internal and external conflict in every scene
+- Stakes that matter personally to characters
+- Consequences that carry forward
+- Power usage shows costs immediately
+- Romantic tension complicates other conflicts
+
+### Magic System Consistency
+
+**Power Usage Rules**
+- Every magical effect must reference costs/consequences
+- Stronger magic requires greater sacrifice
+- Corruption is cumulative and visible
+- Recovery methods are limited and difficult
+- Power tempts but punishes overuse
+
+**Sensory Descriptions**
+- Magic affects multiple senses (sight, sound, touch, smell)
+- Each magic type has distinctive signature
+- Environmental effects linger after use
+- Physical toll visible on practitioners
+- Emotional/psychological effects described
+
+### Quality Checklist
+
+**Every Draft Should Include:**
+- [ ] At least 3-5 grimdark atmospheric elements per 100 words
+- [ ] Clear consequences or costs for any power/magic use
+- [ ] Emotional complexity in character interactions
+- [ ] World-specific terminology and locations
+- [ ] Sensory details that support mood
+- [ ] Romantic tension appropriate to character relationships
+- [ ] Internal conflict driving external action
+- [ ] Foreshadowing or consequence from previous events
+
+**Red Flags to Avoid:**
+- [ ] Overly cheerful or optimistic tone
+- [ ] Magic without costs or consequences
+- [ ] Generic fantasy language or concepts
+- [ ] Flat emotional responses to significant events
+- [ ] Perfect solutions to complex problems
+- [ ] Relationships without conflict or growth
+- [ ] Power without personal sacrifice
+- [ ] Actions without lasting consequences
+
+### Editorial Standards
+
+**Approval Criteria:**
+- Tone score ≥70/100 on automated analysis
+- All magic usage includes cost references
+- Character motivations clearly established
+- World-building consistent with canonical sources
+- Romantic elements enhance rather than distract
+- No continuity errors with existing content
+- Sensory details support atmospheric goals
+- Internal/external conflict balanced
+
+**Revision Priorities:**
+1. Fix continuity errors and canonical inconsistencies
+2. Strengthen grimdark atmosphere and consequences
+3. Develop romantic tension and emotional depth
+4. Integrate world-specific terminology
+5. Polish prose for flow and impact
+6. Verify character voice consistency

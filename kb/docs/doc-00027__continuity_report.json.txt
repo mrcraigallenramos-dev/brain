@@ -1,0 +1,108 @@
+{
+  "generated_at": "2025-09-14T20:13:23.103674",
+  "files_analyzed": 2,
+  "total_issues": 9,
+  "issues_by_severity": {
+    "medium": 9
+  },
+  "issues_by_type": {
+    "name_inconsistency": 8,
+    "age_inconsistency": 1
+  },
+  "all_issues": [
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:13:23.098148"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadowmend' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:13:23.098181"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Lyra' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:13:23.098231"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Lyra Shadowmend' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:13:23.098245"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:13:23.103409"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:13:23.103433"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:13:23.103453"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow Realm' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:13:23.103458"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "age_inconsistency",
+      "description": "Multiple different ages referenced: [1, 2, 3, 4]",
+      "location": "Multiple drafts",
+      "suggested_fix": "Establish consistent character age across all content",
+      "detected_at": "2025-09-14T20:13:23.103622"
+    }
+  ],
+  "high_severity_issues": [],
+  "recommendations": [
+    "Establish canonical name usage guidelines"
+  ]
+}

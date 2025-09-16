@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Magic Schema",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "description",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^magic_[a-z0-9_]+$",
+      "description": "Unique magic identifier"
+    },
+    "name": {
+      "type": "string",
+      "description": "Magic name or spell"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "magic"
+      ],
+      "description": "Entity category"
+    },
+    "description": {
+      "type": "string",
+      "description": "Magic description"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "spell",
+        "artifact",
+        "system",
+        "ability",
+        "ritual",
+        "other"
+      ],
+      "description": "Type of magic"
+    },
+    "practitioners": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Who can use this magic"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Requirements or components"
+    },
+    "effects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Magical effects"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "file",
+        "section",
+        "line_start",
+        "line_end"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "line_start": {
+          "type": "integer"
+        },
+        "line_end": {
+          "type": "integer"
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Searchable tags"
+    }
+  }
+}

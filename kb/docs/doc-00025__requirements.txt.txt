@@ -1,0 +1,5 @@
+pyyaml>=6.0
+jsonschema>=4.0
+spacy>=3.4.0
+pathlib
+argparse

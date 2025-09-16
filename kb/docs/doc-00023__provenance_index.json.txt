@@ -1,0 +1,344 @@
+{
+  "misc_lyra_shadowmend": {
+    "file": "sample_characters.md",
+    "section": "Lyra Shadowmend",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_arcane_sanctum": {
+    "file": "sample_characters.md",
+    "section": "Master Aldric",
+    "line_start": 26,
+    "line_end": 26
+  },
+  "misc_she": {
+    "file": "sample_characters.md",
+    "section": "Elara Windwhisper",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_born": {
+    "file": "sample_characters.md",
+    "section": "Lyra Shadowmend",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_elderwick": {
+    "file": "sample_locations.md",
+    "section": "Elderwick",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_shadow_realm": {
+    "file": "sample_characters.md",
+    "section": "Lyra Shadowmend",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_marcus_ironforge": {
+    "file": "sample_characters.md",
+    "section": "Marcus Ironforge",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_iron_peaks": {
+    "file": "sample_locations.md",
+    "section": "Ironhold",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_stormbreaker": {
+    "file": "sample_magic.md",
+    "section": "Stormbreaker",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_iron_guard": {
+    "file": "sample_characters.md",
+    "section": "Marcus Ironforge",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_his": {
+    "file": "sample_characters.md",
+    "section": "Marcus Ironforge",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_elara_windwhisper": {
+    "file": "sample_characters.md",
+    "section": "Elara Windwhisper",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_moonwood_forest": {
+    "file": "sample_characters.md",
+    "section": "Elara Windwhisper",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_lord_malachar": {
+    "file": "sample_characters.md",
+    "section": "Lord Malachar",
+    "line_start": 18,
+    "line_end": 18
+  },
+  "misc_crystal": {
+    "file": "sample_characters.md",
+    "section": "Lord Malachar",
+    "line_start": 18,
+    "line_end": 18
+  },
+  "misc_eternal_light": {
+    "file": "sample_characters.md",
+    "section": "Lord Malachar",
+    "line_start": 18,
+    "line_end": 18
+  },
+  "misc_shadow_legion": {
+    "file": "sample_characters.md",
+    "section": "Lord Malachar",
+    "line_start": 18,
+    "line_end": 18
+  },
+  "misc_the_crimson_witch": {
+    "file": "sample_characters.md",
+    "section": "The Crimson Witch",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_her": {
+    "file": "sample_characters.md",
+    "section": "The Crimson Witch",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_master_aldric": {
+    "file": "sample_characters.md",
+    "section": "Master Aldric",
+    "line_start": 26,
+    "line_end": 26
+  },
+  "misc_lyra": {
+    "file": "sample_characters.md",
+    "section": "Master Aldric",
+    "line_start": 26,
+    "line_end": 26
+  },
+  "misc_captain_thorne": {
+    "file": "sample_characters.md",
+    "section": "Captain Thorne",
+    "line_start": 28,
+    "line_end": 29
+  },
+  "misc_goldenhaven": {
+    "file": "sample_locations.md",
+    "section": "Goldenhaven",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_western_kingdoms": {
+    "file": "sample_locations.md",
+    "section": "Goldenhaven",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_built": {
+    "file": "sample_locations.md",
+    "section": "Goldenhaven",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_royal_palace": {
+    "file": "sample_locations.md",
+    "section": "Goldenhaven",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_golden_guard": {
+    "file": "sample_locations.md",
+    "section": "Goldenhaven",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "misc_great_library": {
+    "file": "sample_locations.md",
+    "section": "Elderwick",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_academy": {
+    "file": "sample_locations.md",
+    "section": "Elderwick",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_arcane_arts": {
+    "file": "sample_locations.md",
+    "section": "Elderwick",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "misc_ironhold": {
+    "file": "sample_locations.md",
+    "section": "Ironhold",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_carved": {
+    "file": "sample_locations.md",
+    "section": "Ironhold",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "misc_the_moonwood_forest": {
+    "file": "sample_locations.md",
+    "section": "Moonwood Forest",
+    "line_start": 18,
+    "line_end": 18
+  },
+  "misc_the_shadow_realm": {
+    "file": "sample_locations.md",
+    "section": "The Shadow Realm",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_the_iron_peaks": {
+    "file": "sample_locations.md",
+    "section": "Iron Peaks",
+    "line_start": 24,
+    "line_end": 24
+  },
+  "misc_located": {
+    "file": "sample_locations.md",
+    "section": "The Crystal of Eternal Light",
+    "line_start": 29,
+    "line_end": 29
+  },
+  "misc_sacred_temple": {
+    "file": "sample_locations.md",
+    "section": "The Crystal of Eternal Light",
+    "line_start": 29,
+    "line_end": 29
+  },
+  "magic_shadow_magic": {
+    "file": "sample_magic.md",
+    "section": "Shadow Magic",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "magic_shadow_realm": {
+    "file": "sample_magic.md",
+    "section": "Shadow Magic",
+    "line_start": 7,
+    "line_end": 7
+  },
+  "magic_elemental_magic": {
+    "file": "sample_magic.md",
+    "section": "Elemental Magic",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "magic_most": {
+    "file": "sample_magic.md",
+    "section": "Elemental Magic",
+    "line_start": 10,
+    "line_end": 10
+  },
+  "magic_blood_magic": {
+    "file": "sample_magic.md",
+    "section": "Blood Magic",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "magic_practitioners": {
+    "file": "sample_magic.md",
+    "section": "Blood Magic",
+    "line_start": 13,
+    "line_end": 13
+  },
+  "magic_divine_magic": {
+    "file": "sample_magic.md",
+    "section": "Divine Magic",
+    "line_start": 16,
+    "line_end": 16
+  },
+  "magic_paladins": {
+    "file": "sample_magic.md",
+    "section": "Divine Magic",
+    "line_start": 16,
+    "line_end": 16
+  },
+  "misc_marcus": {
+    "file": "sample_magic.md",
+    "section": "Stormbreaker",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_storm_god": {
+    "file": "sample_magic.md",
+    "section": "Stormbreaker",
+    "line_start": 21,
+    "line_end": 21
+  },
+  "misc_the_crimson_orb": {
+    "file": "sample_magic.md",
+    "section": "The Crimson Orb",
+    "line_start": 24,
+    "line_end": 24
+  },
+  "misc_moonbow": {
+    "file": "sample_magic.md",
+    "section": "Moonbow",
+    "line_start": 27,
+    "line_end": 27
+  },
+  "misc_elara": {
+    "file": "sample_magic.md",
+    "section": "Moonbow",
+    "line_start": 27,
+    "line_end": 27
+  },
+  "misc_world_tree": {
+    "file": "sample_magic.md",
+    "section": "Moonbow",
+    "line_start": 27,
+    "line_end": 27
+  },
+  "misc_its": {
+    "file": "sample_magic.md",
+    "section": "Moonbow",
+    "line_start": 27,
+    "line_end": 27
+  },
+  "misc_shadow_step": {
+    "file": "sample_magic.md",
+    "section": "Shadow Step",
+    "line_start": 32,
+    "line_end": 32
+  },
+  "misc_overuse": {
+    "file": "sample_magic.md",
+    "section": "Shadow Step",
+    "line_start": 32,
+    "line_end": 32
+  },
+  "misc_flame_lance": {
+    "file": "sample_magic.md",
+    "section": "Flame Lance",
+    "line_start": 35,
+    "line_end": 35
+  },
+  "misc_master": {
+    "file": "sample_magic.md",
+    "section": "Flame Lance",
+    "line_start": 35,
+    "line_end": 35
+  },
+  "misc_divine_shield": {
+    "file": "sample_magic.md",
+    "section": "Divine Shield",
+    "line_start": 37,
+    "line_end": 38
+  }
+}

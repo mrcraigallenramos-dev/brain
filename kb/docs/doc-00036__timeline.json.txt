@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-14T20:24:02.030965",
+    "total_entries": 6,
+    "date_range": {
+      "earliest": 845,
+      "latest": 848,
+      "span": 4
+    },
+    "series_count": 1,
+    "confidence_breakdown": {
+      "high": 3,
+      "medium": 3
+    }
+  },
+  "master_timeline": [
+    {
+      "id": "event_stormbreaker_bonding",
+      "name": "Marcus Claims Stormbreaker",
+      "type": "event",
+      "date": {
+        "year": 845,
+        "month": 8,
+        "confidence": "high",
+        "original": "Year 845, 8th Month"
+      },
+      "location": "Iron Peaks",
+      "participants": [
+        "Marcus Ironforge",
+        "Storm God Avatar",
+        "Iron Guard witnesses"
+      ],
+      "outcome": "Marcus gains storm powers; Becomes Iron Guard champion; Attracts enemies",
+      "description": "Marcus proves worthy and bonds with legendary hammer",
+      "significance": "Establishes Marcus as major power player",
+      "novella_id": "Novella_01",
+      "confidence": "high",
+      "source": "events"
+    },
+    {
+      "id": "scene_portal_incident",
+      "name": "The Dimensional Rift Opens",
+      "type": "scene",
+      "date": {
+        "year": 847,
+        "month": null,
+        "confidence": "medium"
+      },
+      "location": "Arcane Sanctum Amplification Chamber",
+      "participants": [
+        "Lyra Shadowmend",
+        "Master Valdris"
+      ],
+      "outcome": "Valdris lost, Lyra traumatized, research banned",
+      "description": "Lyra accidentally opens portal, Master Valdris sacrifices himself",
+      "significance": "Key scene: Horror and guilt as mentor is lost",
+      "novella_id": "Novella_01",
+      "confidence": "medium",
+      "source": "scenes"
+    },
+    {
+      "id": "scene_stormbreaker_trial",
+      "name": "Trial of the Storm God",
+      "type": "scene",
+      "date": {
+        "year": 847,
+        "month": null,
+        "confidence": "medium"
+      },
+      "location": "Mountain peak during thunderstorm",
+      "participants": [
+        "Marcus Ironforge",
+        "Storm God Avatar"
+      ],
+      "outcome": "Marcus becomes Stormbreaker's wielder",
+      "description": "Marcus faces divine trial to prove worthy of Stormbreaker",
+      "significance": "Key scene: Determination and self-acceptance",
+      "novella_id": "Novella_01",
+      "confidence": "medium",
+      "source": "scenes"
+    },
+    {
+      "id": "scene_first_meeting",
+      "name": "Fateful Encounter in Goldenhaven",
+      "type": "scene",
+      "date": {
+        "year": 847,
+        "month": null,
+        "confidence": "medium"
+      },
+      "location": "Goldenhaven market district under attack",
+      "participants": [
+        "Lyra Shadowmend",
+        "Marcus Ironforge",
+        "Elara Windwhisper"
+      ],
+      "outcome": "Party begins to form, mutual respect established",
+      "description": "Lyra and Marcus first meet during market district attack",
+      "significance": "Key scene: Mutual recognition of kindred spirits",
+      "novella_id": "Novella_01",
+      "confidence": "medium",
+      "source": "scenes"
+    },
+    {
+      "id": "event_portal_incident",
+      "name": "The Shadow Portal Incident",
+      "type": "event",
+      "date": {
+        "year": 847,
+        "month": 3,
+        "confidence": "high",
+        "original": "Year 847, 3rd Month"
+      },
+      "location": "Arcane Sanctum",
+      "participants": [
+        "Lyra Shadowmend",
+        "Master Valdris",
+        "Student witnesses"
+      ],
+      "outcome": "Permanent rift to Shadow Realm; Lyra's exile; Research restrictions",
+      "description": "Dimensional magic experiment goes wrong, Master Valdris consumed",
+      "significance": "Catalyst event that starts Lyra's character arc",
+      "novella_id": "Novella_01",
+      "confidence": "high",
+      "source": "events"
+    },
+    {
+      "id": "event_party_formation",
+      "name": "The Party Forms",
+      "type": "event",
+      "date": {
+        "year": 848,
+        "month": 1,
+        "confidence": "high",
+        "original": "Year 848, 1st Month"
+      },
+      "location": "Goldenhaven",
+      "participants": [
+        "Lyra Shadowmend",
+        "Marcus Ironforge",
+        "Elara Windwhisper",
+        "Captain Thorne"
+      ],
+      "outcome": "Alliance formed; Joint mission accepted; Mutual trust begins",
+      "description": "Lyra, Marcus, and Elara join forces against common threat",
+      "significance": "Beginning of main party dynamic",
+      "novella_id": "Novella_01",
+      "confidence": "high",
+      "source": "events"
+    }
+  ],
+  "series_timelines": {
+    "Novella_01": [
+      {
+        "id": "event_stormbreaker_bonding",
+        "name": "Marcus Claims Stormbreaker",
+        "type": "event",
+        "date": {
+          "year": 845,
+          "month": 8,
+          "confidence": "high",
+          "original": "Year 845, 8th Month"
+        },
+        "location": "Iron Peaks",
+        "participants": [
+          "Marcus Ironforge",
+          "Storm God Avatar",
+          "Iron Guard witnesses"
+        ],
+        "outcome": "Marcus gains storm powers; Becomes Iron Guard champion; Attracts enemies",
+        "description": "Marcus proves worthy and bonds with legendary hammer",
+        "significance": "Establishes Marcus as major power player",
+        "novella_id": "Novella_01",
+        "confidence": "high",
+        "source": "events"
+      },
+      {
+        "id": "scene_portal_incident",
+        "name": "The Dimensional Rift Opens",
+        "type": "scene",
+        "date": {
+          "year": 847,
+          "month": null,
+          "confidence": "medium"
+        },
+        "location": "Arcane Sanctum Amplification Chamber",
+        "participants": [
+          "Lyra Shadowmend",
+          "Master Valdris"
+        ],
+        "outcome": "Valdris lost, Lyra traumatized, research banned",
+        "description": "Lyra accidentally opens portal, Master Valdris sacrifices himself",
+        "significance": "Key scene: Horror and guilt as mentor is lost",
+        "novella_id": "Novella_01",
+        "confidence": "medium",
+        "source": "scenes"
+      },
+      {
+        "id": "scene_stormbreaker_trial",
+        "name": "Trial of the Storm God",
+        "type": "scene",
+        "date": {
+          "year": 847,
+          "month": null,
+          "confidence": "medium"
+        },
+        "location": "Mountain peak during thunderstorm",
+        "participants": [
+          "Marcus Ironforge",
+          "Storm God Avatar"
+        ],
+        "outcome": "Marcus becomes Stormbreaker's wielder",
+        "description": "Marcus faces divine trial to prove worthy of Stormbreaker",
+        "significance": "Key scene: Determination and self-acceptance",
+        "novella_id": "Novella_01",
+        "confidence": "medium",
+        "source": "scenes"
+      },
+      {
+        "id": "scene_first_meeting",
+        "name": "Fateful Encounter in Goldenhaven",
+        "type": "scene",
+        "date": {
+          "year": 847,
+          "month": null,
+          "confidence": "medium"
+        },
+        "location": "Goldenhaven market district under attack",
+        "participants": [
+          "Lyra Shadowmend",
+          "Marcus Ironforge",
+          "Elara Windwhisper"
+        ],
+        "outcome": "Party begins to form, mutual respect established",
+        "description": "Lyra and Marcus first meet during market district attack",
+        "significance": "Key scene: Mutual recognition of kindred spirits",
+        "novella_id": "Novella_01",
+        "confidence": "medium",
+        "source": "scenes"
+      },
+      {
+        "id": "event_portal_incident",
+        "name": "The Shadow Portal Incident",
+        "type": "event",
+        "date": {
+          "year": 847,
+          "month": 3,
+          "confidence": "high",
+          "original": "Year 847, 3rd Month"
+        },
+        "location": "Arcane Sanctum",
+        "participants": [
+          "Lyra Shadowmend",
+          "Master Valdris",
+          "Student witnesses"
+        ],
+        "outcome": "Permanent rift to Shadow Realm; Lyra's exile; Research restrictions",
+        "description": "Dimensional magic experiment goes wrong, Master Valdris consumed",
+        "significance": "Catalyst event that starts Lyra's character arc",
+        "novella_id": "Novella_01",
+        "confidence": "high",
+        "source": "events"
+      },
+      {
+        "id": "event_party_formation",
+        "name": "The Party Forms",
+        "type": "event",
+        "date": {
+          "year": 848,
+          "month": 1,
+          "confidence": "high",
+          "original": "Year 848, 1st Month"
+        },
+        "location": "Goldenhaven",
+        "participants": [
+          "Lyra Shadowmend",
+          "Marcus Ironforge",
+          "Elara Windwhisper",
+          "Captain Thorne"
+        ],
+        "outcome": "Alliance formed; Joint mission accepted; Mutual trust begins",
+        "description": "Lyra, Marcus, and Elara join forces against common threat",
+        "significance": "Beginning of main party dynamic",
+        "novella_id": "Novella_01",
+        "confidence": "high",
+        "source": "events"
+      }
+    ]
+  },
+  "statistics": {
+    "events": 3,
+    "scenes": 3,
+    "dated_entries": 6,
+    "undated_entries": 0
+  }
+}

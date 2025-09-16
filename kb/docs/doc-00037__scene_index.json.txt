@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-14T20:25:19.716816",
+    "total_scenes": 3,
+    "total_tags": 28,
+    "average_tags_per_scene": 10.333333333333334,
+    "most_common_tags": [
+      [
+        "action_magic_use",
+        2
+      ],
+      [
+        "character_lyra_shadowmend",
+        2
+      ],
+      [
+        "character_marcus_ironforge",
+        2
+      ],
+      [
+        "trauma",
+        1
+      ],
+      [
+        "character_master_valdris",
+        1
+      ],
+      [
+        "location_indoor",
+        1
+      ],
+      [
+        "sacrifice",
+        1
+      ],
+      [
+        "objective_ritual",
+        1
+      ],
+      [
+        "magic_accident",
+        1
+      ],
+      [
+        "location_magical",
+        1
+      ]
+    ],
+    "character_appearances": {
+      "Lyra Shadowmend": 2,
+      "Marcus Ironforge": 2,
+      "Master Valdris": 1,
+      "Storm God Avatar": 1,
+      "Elara Windwhisper": 1
+    },
+    "location_usage": {
+      "Arcane Sanctum Amplification Chamber": 1,
+      "Mountain peak during thunderstorm": 1,
+      "Goldenhaven market district under attack": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_portal_incident",
+      "name": "The Dimensional Rift Opens",
+      "description": "Lyra accidentally opens portal, Master Valdris sacrifices himself",
+      "summary": "Lyra accidentally opens portal, Master Valdris sacrifices himself; Objective: Demonstrate dimensional magic theory; Focus: Horror and guilt as mentor is lost",
+      "objective": "Demonstrate dimensional magic theory",
+      "emotional_focus": "Horror and guilt as mentor is lost",
+      "setting": "Arcane Sanctum Amplification Chamber",
+      "characters": [
+        "Lyra Shadowmend",
+        "Master Valdris"
+      ],
+      "tags": [
+        "action_magic_use",
+        "character_lyra_shadowmend",
+        "character_master_valdris",
+        "emotion_guilt",
+        "guilt",
+        "location_indoor",
+        "location_magical",
+        "magic_accident",
+        "objective_ritual",
+        "sacrifice",
+        "trauma"
+      ],
+      "beats": [
+        "Lyra attempts theoretical demonstration",
+        "Magic interacts unpredictably with amplification crystals",
+        "Dimensional rift tears open",
+        "Shadow entities pour through",
+        "Master Valdris shields students, gets pulled in",
+        "Lyra collapses portal but too late"
+      ],
+      "stakes": "Life/death, magical catastrophe containment",
+      "outcome": "Valdris lost, Lyra traumatized, research banned",
+      "word_count": 1200,
+      "novella_id": "Novella_01",
+      "searchable_text": "the dimensional rift opens lyra accidentally opens portal, master valdris sacrifices himself demonstrate dimensional magic theory horror and guilt as mentor is lost arcane sanctum amplification chamber lyra shadowmend master valdris lyra attempts theoretical demonstration magic interacts unpredictably with amplification crystals dimensional rift tears open shadow entities pour through master valdris shields students, gets pulled in lyra collapses portal but too late life/death, magical catastrophe containment valdris lost, lyra traumatized, research banned trauma character_master_valdris location_indoor sacrifice objective_ritual magic_accident location_magical action_magic_use character_lyra_shadowmend emotion_guilt guilt"
+    },
+    {
+      "id": "scene_stormbreaker_trial",
+      "name": "Trial of the Storm God",
+      "description": "Marcus faces divine trial to prove worthy of Stormbreaker",
+      "summary": "Marcus faces divine trial to prove worthy of Stormbreaker; Objective: Prove worthiness for legendary artifact; Focus: Determination and self-acceptance",
+      "objective": "Prove worthiness for legendary artifact",
+      "emotional_focus": "Determination and self-acceptance",
+      "setting": "Mountain peak during thunderstorm",
+      "characters": [
+        "Marcus Ironforge",
+        "Storm God Avatar"
+      ],
+      "tags": [
+        "action_movement",
+        "character_marcus_ironforge",
+        "character_storm_god_avatar",
+        "divine_trial",
+        "emotion_determination",
+        "location_natural",
+        "location_outdoor",
+        "power",
+        "responsibility",
+        "worthiness"
+      ],
+      "beats": [
+        "Marcus climbs sacred peak alone",
+        "Storm God manifests as lightning elemental",
+        "Physical trial of strength and endurance",
+        "Spiritual trial revealing inner motivations",
+        "Marcus accepts responsibility for protection",
+        "Stormbreaker appears and bonds with him"
+      ],
+      "stakes": "Divine approval, great power and responsibility",
+      "outcome": "Marcus becomes Stormbreaker's wielder",
+      "word_count": 980,
+      "novella_id": "Novella_01",
+      "searchable_text": "trial of the storm god marcus faces divine trial to prove worthy of stormbreaker prove worthiness for legendary artifact determination and self-acceptance mountain peak during thunderstorm marcus ironforge storm god avatar marcus climbs sacred peak alone storm god manifests as lightning elemental physical trial of strength and endurance spiritual trial revealing inner motivations marcus accepts responsibility for protection stormbreaker appears and bonds with him divine approval, great power and responsibility marcus becomes stormbreaker's wielder location_natural emotion_determination action_movement responsibility character_marcus_ironforge divine_trial character_storm_god_avatar worthiness location_outdoor power"
+    },
+    {
+      "id": "scene_first_meeting",
+      "name": "Fateful Encounter in Goldenhaven",
+      "description": "Lyra and Marcus first meet during market district attack",
+      "summary": "Lyra and Marcus first meet during market district attack; Objective: Defend civilians from shadow creatures; Focus: Mutual recognition of kindred spirits",
+      "objective": "Defend civilians from shadow creatures",
+      "emotional_focus": "Mutual recognition of kindred spirits",
+      "setting": "Goldenhaven market district under attack",
+      "characters": [
+        "Lyra Shadowmend",
+        "Marcus Ironforge",
+        "Elara Windwhisper"
+      ],
+      "tags": [
+        "action_magic_use",
+        "character_elara_windwhisper",
+        "character_lyra_shadowmend",
+        "character_marcus_ironforge",
+        "combat",
+        "first_meeting",
+        "location_city",
+        "objective_combat",
+        "recognition",
+        "teamwork"
+      ],
+      "beats": [
+        "Shadow creatures attack market",
+        "Lyra reluctantly uses shadow magic to help",
+        "Marcus arrives with Stormbreaker lightning",
+        "Elara provides archery support from rooftops",
+        "Three fight together effectively",
+        "Recognize shared goals and values"
+      ],
+      "stakes": "Civilian lives, first impressions",
+      "outcome": "Party begins to form, mutual respect established",
+      "word_count": 1150,
+      "novella_id": "Novella_01",
+      "searchable_text": "fateful encounter in goldenhaven lyra and marcus first meet during market district attack defend civilians from shadow creatures mutual recognition of kindred spirits goldenhaven market district under attack lyra shadowmend marcus ironforge elara windwhisper shadow creatures attack market lyra reluctantly uses shadow magic to help marcus arrives with stormbreaker lightning elara provides archery support from rooftops three fight together effectively recognize shared goals and values civilian lives, first impressions party begins to form, mutual respect established first_meeting combat character_marcus_ironforge objective_combat teamwork character_elara_windwhisper recognition action_magic_use character_lyra_shadowmend location_city"
+    }
+  ],
+  "indices": {
+    "by_tag": {
+      "action_magic_use": [
+        "scene_portal_incident",
+        "scene_first_meeting"
+      ],
+      "character_lyra_shadowmend": [
+        "scene_portal_incident",
+        "scene_first_meeting"
+      ],
+      "character_master_valdris": [
+        "scene_portal_incident"
+      ],
+      "emotion_guilt": [
+        "scene_portal_incident"
+      ],
+      "guilt": [
+        "scene_portal_incident"
+      ],
+      "location_indoor": [
+        "scene_portal_incident"
+      ],
+      "location_magical": [
+        "scene_portal_incident"
+      ],
+      "magic_accident": [
+        "scene_portal_incident"
+      ],
+      "objective_ritual": [
+        "scene_portal_incident"
+      ],
+      "sacrifice": [
+        "scene_portal_incident"
+      ],
+      "trauma": [
+        "scene_portal_incident"
+      ],
+      "action_movement": [
+        "scene_stormbreaker_trial"
+      ],
+      "character_marcus_ironforge": [
+        "scene_stormbreaker_trial",
+        "scene_first_meeting"
+      ],
+      "character_storm_god_avatar": [
+        "scene_stormbreaker_trial"
+      ],
+      "divine_trial": [
+        "scene_stormbreaker_trial"
+      ],
+      "emotion_determination": [
+        "scene_stormbreaker_trial"
+      ],
+      "location_natural": [
+        "scene_stormbreaker_trial"
+      ],
+      "location_outdoor": [
+        "scene_stormbreaker_trial"
+      ],
+      "power": [
+        "scene_stormbreaker_trial"
+      ],
+      "responsibility": [
+        "scene_stormbreaker_trial"
+      ],
+      "worthiness": [
+        "scene_stormbreaker_trial"
+      ],
+      "character_elara_windwhisper": [
+        "scene_first_meeting"
+      ],
+      "combat": [
+        "scene_first_meeting"
+      ],
+      "first_meeting": [
+        "scene_first_meeting"
+      ],
+      "location_city": [
+        "scene_first_meeting"
+      ],
+      "objective_combat": [
+        "scene_first_meeting"
+      ],
+      "recognition": [
+        "scene_first_meeting"
+      ],
+      "teamwork": [
+        "scene_first_meeting"
+      ]
+    },
+    "by_character": {
+      "Lyra Shadowmend": [
+        "scene_portal_incident",
+        "scene_first_meeting"
+      ],
+      "Master Valdris": [
+        "scene_portal_incident"
+      ],
+      "Marcus Ironforge": [
+        "scene_stormbreaker_trial",
+        "scene_first_meeting"
+      ],
+      "Storm God Avatar": [
+        "scene_stormbreaker_trial"
+      ],
+      "Elara Windwhisper": [
+        "scene_first_meeting"
+      ]
+    },
+    "by_novella": {
+      "Novella_01": [
+        "scene_portal_incident",
+        "scene_stormbreaker_trial",
+        "scene_first_meeting"
+      ]
+    }
+  }
+}

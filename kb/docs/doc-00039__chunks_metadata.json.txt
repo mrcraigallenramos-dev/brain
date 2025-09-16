@@ -1,0 +1,15 @@
+{
+  "total_chunks": 7,
+  "chunk_types": [
+    "description"
+  ],
+  "categories": [
+    "events",
+    "magic",
+    "characters",
+    "locations",
+    "scenes"
+  ],
+  "average_chunk_size": 11.285714285714286,
+  "created_at": "2025-09-14T20:41:51.600179"
+}

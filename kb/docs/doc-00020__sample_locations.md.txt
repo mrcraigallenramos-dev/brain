@@ -1,0 +1,31 @@
+# Locations
+
+## Major Cities
+
+### Goldenhaven
+Goldenhaven is the capital city of the Western Kingdoms. Built on seven hills, it houses the Royal Palace and serves as the center of trade and politics. The city is protected by massive walls and the elite Golden Guard.
+
+### Elderwick
+Elderwick is an ancient city built around the Great Library. It is home to scholars, mages, and the prestigious Academy of Arcane Arts. The city is surrounded by crystalline towers that amplify magical energy.
+
+### Ironhold
+Ironhold is the mountain fortress of the Iron Peaks region. Carved directly into the mountainside, it serves as both a city and an impregnable fortress. The city is famous for its master smiths and warriors.
+
+## Regions
+
+### Moonwood Forest
+The Moonwood Forest is an ancient elven realm filled with silver-leafed trees that glow under moonlight. The forest is protected by elven rangers and contains many sacred groves and hidden pathways.
+
+### The Shadow Realm
+The Shadow Realm is a parallel dimension filled with dark energy and twisted creatures. It can only be accessed through magical portals, and prolonged exposure corrupts both mind and body.
+
+### Iron Peaks
+The Iron Peaks are a range of tall, snow-capped mountains rich in precious metals and gems. The region is home to hardy mountain folk and dangerous creatures like frost giants.
+
+## Landmarks
+
+### The Crystal of Eternal Light
+Located in the heart of the Sacred Temple, this massive crystal provides magical energy to the entire realm. It is heavily guarded and considered the most sacred artifact.
+
+### Dragonspine Ridge
+A treacherous mountain pass where ancient dragons once nested. The bones of these great beasts still litter the landscape, and their lingering magic affects the local wildlife.

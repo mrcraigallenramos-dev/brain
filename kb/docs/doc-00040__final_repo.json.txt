@@ -1,0 +1,531 @@
+{
+  "canon_metadata": {
+    "version": "1.0",
+    "export_timestamp": "2025-09-14T20:41:51.566469",
+    "total_entities": 7,
+    "total_word_count": 294,
+    "categories": {
+      "characters": {
+        "count": 2,
+        "word_count": 93
+      },
+      "locations": {
+        "count": 2,
+        "word_count": 45
+      },
+      "magic": {
+        "count": 1,
+        "word_count": 31
+      },
+      "events": {
+        "count": 1,
+        "word_count": 59
+      },
+      "scenes": {
+        "count": 1,
+        "word_count": 66
+      }
+    },
+    "schema_validation": "passed",
+    "export_format": "AI_Ready_JSON"
+  },
+  "retrieval_config": {
+    "chunk_size": 500,
+    "overlap": 50,
+    "embedding_model": "text-embedding-ada-002",
+    "max_context_tokens": 8000,
+    "retrieval_strategy": "hybrid_semantic_keyword"
+  },
+  "entities_by_category": {
+    "characters": [
+      {
+        "id": "char_lyra_shadowmend",
+        "name": "Lyra Shadowmend",
+        "category": "character",
+        "description": "A powerful shadow mage haunted by dimensional magic accident that consumed her mentor",
+        "age_approx": 23,
+        "core_trauma": "Dimensional portal accident that consumed Master Valdris",
+        "emotional_arc": "Guilt to acceptance to redemption through learning to trust others",
+        "backstory": "Born to merchant family, showed magical sensitivity, trained at Arcane Sanctum under Master Valdris",
+        "relationships": {
+          "Marcus Ironforge": {
+            "type": "ally",
+            "strength": 8,
+            "description": "Trusted party member and emotional anchor"
+          },
+          "Elara Windwhisper": {
+            "type": "friend",
+            "strength": 6,
+            "description": "Fellow party member, provides guidance"
+          }
+        },
+        "appearances": [
+          "Novella_01",
+          "Novella_02",
+          "Novella_03"
+        ],
+        "key_scenes": [
+          "scene_portal_incident",
+          "scene_first_party_meeting"
+        ],
+        "magic_abilities": [
+          "Shadow Magic",
+          "Dimensional Resonance",
+          "Portal Creation"
+        ],
+        "current_status": "Active party member seeking redemption",
+        "export_metadata": {
+          "source_file": "canonical/characters/char_lyra_shadowmend.yaml",
+          "category": "characters",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "ae5e350f85e1"
+        },
+        "word_count": 48
+      },
+      {
+        "id": "char_marcus_ironforge",
+        "name": "Marcus Ironforge",
+        "category": "character",
+        "description": "Master blacksmith and warrior wielding the legendary artifact Stormbreaker",
+        "age_approx": 28,
+        "core_trauma": "Family forge destroyed in raid, became last of his bloodline",
+        "emotional_arc": "Isolation to leadership to brotherhood through protecting others",
+        "backstory": "Last heir of ancient forging family, proved worthy of Stormbreaker during divine trial",
+        "relationships": {
+          "Lyra Shadowmend": {
+            "type": "ally",
+            "strength": 8,
+            "description": "Protects and grounds her during shadow episodes"
+          },
+          "Elara Windwhisper": {
+            "type": "ally",
+            "strength": 5,
+            "description": "Respects her wisdom and archery skills"
+          }
+        },
+        "appearances": [
+          "Novella_01",
+          "Novella_02"
+        ],
+        "key_scenes": [
+          "scene_stormbreaker_bonding",
+          "scene_ironhold_defense",
+          "scene_party_formation"
+        ],
+        "magic_abilities": [
+          "Storm Magic via Stormbreaker",
+          "Lightning Control",
+          "Weather Manipulation"
+        ],
+        "current_status": "Party leader and Stormbreaker wielder",
+        "export_metadata": {
+          "source_file": "canonical/characters/char_marcus_ironforge.yaml",
+          "category": "characters",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "b39b011e6667"
+        },
+        "word_count": 45
+      }
+    ],
+    "locations": [
+      {
+        "id": "loc_goldenhaven",
+        "name": "Goldenhaven",
+        "category": "location",
+        "type": "city",
+        "description": "Capital city of Western Kingdoms built on seven hills, center of trade and politics",
+        "culture": "Cosmopolitan trading hub with diverse population and strong merchant guilds",
+        "environment": "Urban hillside city with grand architecture and busy markets",
+        "notable_landmarks": [
+          "Royal Palace",
+          "Grand Market",
+          "Crystal Spire",
+          "Golden Harbor"
+        ],
+        "history": "Founded 400 years ago as trading post, grew into major political center",
+        "governance": "Royal monarchy with strong merchant guild influence",
+        "key_events": [
+          "event_market_attack",
+          "event_royal_audience",
+          "scene_first_meeting"
+        ],
+        "connected_locations": [
+          "Iron Peaks",
+          "Elderwick",
+          "Moonwood Forest"
+        ],
+        "export_metadata": {
+          "source_file": "canonical/locations/loc_goldenhaven.yaml",
+          "category": "locations",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "d004de23b345"
+        },
+        "word_count": 23
+      },
+      {
+        "id": "loc_shadow_realm",
+        "name": "The Shadow Realm",
+        "category": "location",
+        "type": "realm",
+        "description": "Parallel dimension of darkness and twisted reality, home to shadow entities",
+        "culture": "Alien and hostile to normal life, dominated by shadow entities and corruption",
+        "environment": "Twisted landscape of perpetual twilight with writhing shadows and void rifts",
+        "notable_landmarks": [
+          "Void Gates",
+          "Twisted Spires",
+          "Memory Wells",
+          "Corruption Pools"
+        ],
+        "history": "Ancient dimension that exists parallel to normal reality, source of shadow magic",
+        "dangers": "Shadow corruption, entity possession, dimensional instability, memory loss",
+        "key_events": [
+          "event_portal_incident",
+          "event_valdris_disappearance"
+        ],
+        "access_methods": [
+          "Dimensional portals",
+          "Shadow magic rituals",
+          "Accidental rifts"
+        ],
+        "export_metadata": {
+          "source_file": "canonical/locations/loc_shadow_realm.yaml",
+          "category": "locations",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "521fb5e59725"
+        },
+        "word_count": 22
+      }
+    ],
+    "magic": [
+      {
+        "id": "magic_shadow_magic",
+        "name": "Shadow Magic",
+        "category": "magic",
+        "type": "system",
+        "description": "Dangerous dimensional magic that draws power from the Shadow Realm",
+        "rules": "Requires dimensional resonance between caster and Shadow Realm, creates psychic link",
+        "costs": "Physical exhaustion, light blindness, gradual shadow corruption, emotional numbing",
+        "limitations": "Cannot create permanent effects, dissolves at sunrise, unstable in pure light",
+        "practitioners": [
+          "Lyra Shadowmend",
+          "The Crimson Witch",
+          "Ancient shadow mages"
+        ],
+        "famous_examples": [
+          "Portal Incident at Arcane Sanctum",
+          "Valdris Shadow Army",
+          "Night Traveling"
+        ],
+        "sensory_descriptors": "Cold void sensation, subsonic humming, moving shadows, darkness absorption",
+        "corruption_stages": [
+          "Flickering eyes",
+          "Emotional numbness",
+          "Dimensional slipping",
+          "Entity transformation"
+        ],
+        "recovery_methods": [
+          "Sunlight exposure",
+          "Light crystal contact",
+          "Emotional anchoring"
+        ],
+        "export_metadata": {
+          "source_file": "canonical/magic/magic_shadow_magic.yaml",
+          "category": "magic",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "5a359134a35f"
+        },
+        "word_count": 31
+      }
+    ],
+    "events": [
+      {
+        "id": "event_portal_incident",
+        "name": "The Shadow Portal Incident",
+        "category": "event",
+        "description": "Catastrophic dimensional magic experiment that opened permanent rift to Shadow Realm",
+        "timeline": "Year 847, 3rd Month",
+        "location": "Arcane Sanctum",
+        "participants": [
+          "Lyra Shadowmend",
+          "Master Valdris",
+          "Student witnesses",
+          "Sanctum faculty"
+        ],
+        "consequences": [
+          "Permanent Shadow Realm rift",
+          "Master Valdris consumed",
+          "Lyra's exile",
+          "Research restrictions"
+        ],
+        "significance": "Catalyst event for Lyra's character arc and party formation",
+        "confidence": "high",
+        "novella_id": "Novella_01",
+        "full_details": "During advanced dimensional magic demonstration, Lyra's natural shadow affinity interfaced unpredictably with Sanctum amplification crystals, tearing open permanent dimensional rift. Master Valdris sacrificed himself to save students but was pulled into Shadow Realm.",
+        "export_metadata": {
+          "source_file": "canonical/events/event_portal_incident.yaml",
+          "category": "events",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "c29d009f3ddf"
+        },
+        "word_count": 59
+      }
+    ],
+    "scenes": [
+      {
+        "id": "scene_portal_incident",
+        "name": "The Dimensional Rift Opens",
+        "category": "scene",
+        "description": "Lyra accidentally opens portal during magic demonstration, Master Valdris sacrifices himself",
+        "objective": "Demonstrate theoretical dimensional magic principles to advanced students",
+        "emotional_focus": "Horror, guilt, and traumatic loss as beloved mentor is consumed by darkness",
+        "setting": "Arcane Sanctum Amplification Chamber - crystalline room designed to enhance magical effects",
+        "characters": [
+          "Lyra Shadowmend",
+          "Master Valdris",
+          "Student witnesses"
+        ],
+        "beats": [
+          "Lyra nervously attempts theoretical portal demonstration",
+          "Magic interacts unpredictably with amplification crystals",
+          "Dimensional rift tears open, shadow entities pour through",
+          "Chaos as students flee, Master Valdris steps forward to protect them",
+          "Valdris creates barrier but gets pulled into the void",
+          "Lyra collapses portal in desperation but too late to save mentor"
+        ],
+        "stakes": "Life and death, potential magical catastrophe spreading beyond Sanctum",
+        "outcome": "Valdris lost to Shadow Realm, Lyra traumatized and blamed, research banned",
+        "tags": [
+          "trauma",
+          "magic_accident",
+          "sacrifice",
+          "guilt",
+          "dimensional_magic",
+          "mentor_loss"
+        ],
+        "word_count": 66,
+        "novella_id": "Novella_01",
+        "mood": "Tragic horror with deep personal loss",
+        "themes": [
+          "Unintended consequences",
+          "Sacrifice for others",
+          "Guilt and responsibility"
+        ],
+        "export_metadata": {
+          "source_file": "canonical/scenes/scene_portal_incident.yaml",
+          "category": "scenes",
+          "export_timestamp": "2025-09-14T20:41:51.566469",
+          "content_hash": "26e0302b4ed6"
+        }
+      }
+    ]
+  },
+  "search_indices": {
+    "by_name": {
+      "lyra shadowmend": "char_lyra_shadowmend",
+      "marcus ironforge": "char_marcus_ironforge",
+      "goldenhaven": "loc_goldenhaven",
+      "the shadow realm": "loc_shadow_realm",
+      "shadow magic": "magic_shadow_magic",
+      "the shadow portal incident": "event_portal_incident",
+      "the dimensional rift opens": "scene_portal_incident"
+    },
+    "by_tag": {
+      "trauma": [
+        "scene_portal_incident"
+      ],
+      "magic_accident": [
+        "scene_portal_incident"
+      ],
+      "sacrifice": [
+        "scene_portal_incident"
+      ],
+      "guilt": [
+        "scene_portal_incident"
+      ],
+      "dimensional_magic": [
+        "scene_portal_incident"
+      ],
+      "mentor_loss": [
+        "scene_portal_incident"
+      ]
+    },
+    "by_category": {
+      "characters": [
+        "char_lyra_shadowmend",
+        "char_marcus_ironforge"
+      ],
+      "locations": [
+        "loc_goldenhaven",
+        "loc_shadow_realm"
+      ],
+      "magic": [
+        "magic_shadow_magic"
+      ],
+      "events": [
+        "event_portal_incident"
+      ],
+      "scenes": [
+        "scene_portal_incident"
+      ]
+    },
+    "by_novella": {
+      "Novella_01": [
+        "char_lyra_shadowmend",
+        "char_marcus_ironforge",
+        "event_portal_incident",
+        "scene_portal_incident"
+      ],
+      "Novella_02": [
+        "char_lyra_shadowmend",
+        "char_marcus_ironforge"
+      ],
+      "Novella_03": [
+        "char_lyra_shadowmend"
+      ]
+    }
+  },
+  "relationship_graph": {
+    "total_relationships": 4,
+    "relationships": [
+      {
+        "source": "char_lyra_shadowmend",
+        "source_name": "Lyra Shadowmend",
+        "target_name": "Marcus Ironforge",
+        "type": "ally",
+        "strength": 8,
+        "description": "Trusted party member and emotional anchor"
+      },
+      {
+        "source": "char_lyra_shadowmend",
+        "source_name": "Lyra Shadowmend",
+        "target_name": "Elara Windwhisper",
+        "type": "friend",
+        "strength": 6,
+        "description": "Fellow party member, provides guidance"
+      },
+      {
+        "source": "char_marcus_ironforge",
+        "source_name": "Marcus Ironforge",
+        "target_name": "Lyra Shadowmend",
+        "type": "ally",
+        "strength": 8,
+        "description": "Protects and grounds her during shadow episodes"
+      },
+      {
+        "source": "char_marcus_ironforge",
+        "source_name": "Marcus Ironforge",
+        "target_name": "Elara Windwhisper",
+        "type": "ally",
+        "strength": 5,
+        "description": "Respects her wisdom and archery skills"
+      }
+    ]
+  },
+  "content_chunks": [
+    {
+      "chunk_id": "chunk_0001",
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "chunk_type": "description",
+      "content": "A powerful shadow mage haunted by dimensional magic accident that consumed her mentor",
+      "word_count": 13,
+      "metadata": {
+        "novella_id": "",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0002",
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "chunk_type": "description",
+      "content": "Master blacksmith and warrior wielding the legendary artifact Stormbreaker",
+      "word_count": 9,
+      "metadata": {
+        "novella_id": "",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0003",
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "chunk_type": "description",
+      "content": "Capital city of Western Kingdoms built on seven hills, center of trade and politics",
+      "word_count": 14,
+      "metadata": {
+        "novella_id": "",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0004",
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "chunk_type": "description",
+      "content": "Parallel dimension of darkness and twisted reality, home to shadow entities",
+      "word_count": 11,
+      "metadata": {
+        "novella_id": "",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0005",
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "chunk_type": "description",
+      "content": "Dangerous dimensional magic that draws power from the Shadow Realm",
+      "word_count": 10,
+      "metadata": {
+        "novella_id": "",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0006",
+      "entity_id": "event_portal_incident",
+      "entity_name": "The Shadow Portal Incident",
+      "category": "events",
+      "chunk_type": "description",
+      "content": "Catastrophic dimensional magic experiment that opened permanent rift to Shadow Realm",
+      "word_count": 11,
+      "metadata": {
+        "novella_id": "Novella_01",
+        "tags": [],
+        "importance": "high"
+      }
+    },
+    {
+      "chunk_id": "chunk_0007",
+      "entity_id": "scene_portal_incident",
+      "entity_name": "The Dimensional Rift Opens",
+      "category": "scenes",
+      "chunk_type": "description",
+      "content": "Lyra accidentally opens portal during magic demonstration, Master Valdris sacrifices himself",
+      "word_count": 11,
+      "metadata": {
+        "novella_id": "Novella_01",
+        "tags": [
+          "trauma",
+          "magic_accident",
+          "sacrifice",
+          "guilt",
+          "dimensional_magic",
+          "mentor_loss"
+        ],
+        "importance": "high"
+      }
+    }
+  ]
+}

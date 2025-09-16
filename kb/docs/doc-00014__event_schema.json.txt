@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Event Schema",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "description",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^event_[a-z0-9_]+$",
+      "description": "Unique event identifier"
+    },
+    "name": {
+      "type": "string",
+      "description": "Event name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "event"
+      ],
+      "description": "Entity category"
+    },
+    "description": {
+      "type": "string",
+      "description": "Event description"
+    },
+    "timeline": {
+      "type": "string",
+      "description": "When the event occurred"
+    },
+    "location": {
+      "type": "string",
+      "description": "Where the event occurred"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Characters involved"
+    },
+    "consequences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Outcomes and consequences"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "file",
+        "section",
+        "line_start",
+        "line_end"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "line_start": {
+          "type": "integer"
+        },
+        "line_end": {
+          "type": "integer"
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Searchable tags"
+    }
+  }
+}

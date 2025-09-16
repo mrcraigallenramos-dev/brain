@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "chunk_id": "chunk_0001",
+    "entity_id": "char_lyra_shadowmend",
+    "entity_name": "Lyra Shadowmend",
+    "category": "characters",
+    "chunk_type": "description",
+    "word_count": 13,
+    "metadata": {
+      "novella_id": "",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 1,
+    "chunk_id": "chunk_0002",
+    "entity_id": "char_marcus_ironforge",
+    "entity_name": "Marcus Ironforge",
+    "category": "characters",
+    "chunk_type": "description",
+    "word_count": 9,
+    "metadata": {
+      "novella_id": "",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 2,
+    "chunk_id": "chunk_0003",
+    "entity_id": "loc_goldenhaven",
+    "entity_name": "Goldenhaven",
+    "category": "locations",
+    "chunk_type": "description",
+    "word_count": 14,
+    "metadata": {
+      "novella_id": "",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 3,
+    "chunk_id": "chunk_0004",
+    "entity_id": "loc_shadow_realm",
+    "entity_name": "The Shadow Realm",
+    "category": "locations",
+    "chunk_type": "description",
+    "word_count": 11,
+    "metadata": {
+      "novella_id": "",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 4,
+    "chunk_id": "chunk_0005",
+    "entity_id": "magic_shadow_magic",
+    "entity_name": "Shadow Magic",
+    "category": "magic",
+    "chunk_type": "description",
+    "word_count": 10,
+    "metadata": {
+      "novella_id": "",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 5,
+    "chunk_id": "chunk_0006",
+    "entity_id": "event_portal_incident",
+    "entity_name": "The Shadow Portal Incident",
+    "category": "events",
+    "chunk_type": "description",
+    "word_count": 11,
+    "metadata": {
+      "novella_id": "Novella_01",
+      "tags": [],
+      "importance": "high"
+    }
+  },
+  {
+    "index": 6,
+    "chunk_id": "chunk_0007",
+    "entity_id": "scene_portal_incident",
+    "entity_name": "The Dimensional Rift Opens",
+    "category": "scenes",
+    "chunk_type": "description",
+    "word_count": 11,
+    "metadata": {
+      "novella_id": "Novella_01",
+      "tags": [
+        "trauma",
+        "magic_accident",
+        "sacrifice",
+        "guilt",
+        "dimensional_magic",
+        "mentor_loss"
+      ],
+      "importance": "high"
+    }
+  }
+]

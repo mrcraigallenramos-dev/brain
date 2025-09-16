@@ -1,0 +1,45 @@
+[2025-09-14T19:52:22.869781] Found 3 markdown files to process
+[2025-09-14T19:52:22.869816] Processing file: source/sample_characters.md
+[2025-09-14T19:52:22.869960]   Section: Characters -> Category: characters
+[2025-09-14T19:52:22.869973]   Section: Main Characters -> Category: characters
+[2025-09-14T19:52:22.869992]   Section: Lyra Shadowmend -> Category: misc
+[2025-09-14T19:52:22.876454]   Section: Marcus Ironforge -> Category: misc
+[2025-09-14T19:52:22.880366]   Section: Elara Windwhisper -> Category: misc
+[2025-09-14T19:52:22.882822]   Section: Antagonists -> Category: characters
+[2025-09-14T19:52:22.882850]   Section: Lord Malachar -> Category: misc
+[2025-09-14T19:52:22.886388]   Section: The Crimson Witch -> Category: misc
+[2025-09-14T19:52:22.887947]   Section: Supporting Characters -> Category: characters
+[2025-09-14T19:52:22.887972]   Section: Master Aldric -> Category: misc
+[2025-09-14T19:52:22.890323]   Section: Captain Thorne -> Category: misc
+[2025-09-14T19:52:22.891903] Processed source/sample_characters.md: 25 entities extracted
+[2025-09-14T19:52:22.891927] Processing file: source/sample_locations.md
+[2025-09-14T19:52:22.892000]   Section: Locations -> Category: locations
+[2025-09-14T19:52:22.892016]   Section: Major Cities -> Category: misc
+[2025-09-14T19:52:22.892029]   Section: Goldenhaven -> Category: misc
+[2025-09-14T19:52:22.895902]   Section: Elderwick -> Category: misc
+[2025-09-14T19:52:22.899074]   Section: Ironhold -> Category: misc
+[2025-09-14T19:52:22.901464]   Section: Regions -> Category: locations
+[2025-09-14T19:52:22.901486]   Section: Moonwood Forest -> Category: misc
+[2025-09-14T19:52:22.902313]   Section: The Shadow Realm -> Category: misc
+[2025-09-14T19:52:22.903137]   Section: Iron Peaks -> Category: misc
+[2025-09-14T19:52:22.903935]   Section: Landmarks -> Category: misc
+[2025-09-14T19:52:22.903956]   Section: The Crystal of Eternal Light -> Category: misc
+[2025-09-14T19:52:22.905562]   Section: Dragonspine Ridge -> Category: misc
+[2025-09-14T19:52:22.905607] Processed source/sample_locations.md: 17 entities extracted
+[2025-09-14T19:52:22.905627] Processing file: source/sample_magic.md
+[2025-09-14T19:52:22.905703]   Section: Magic System -> Category: magic
+[2025-09-14T19:52:22.905716]   Section: Schools of Magic -> Category: magic
+[2025-09-14T19:52:22.905726]   Section: Shadow Magic -> Category: magic
+[2025-09-14T19:52:22.908351]   Section: Elemental Magic -> Category: magic
+[2025-09-14T19:52:22.909910]   Section: Blood Magic -> Category: magic
+[2025-09-14T19:52:22.911537]   Section: Divine Magic -> Category: magic
+[2025-09-14T19:52:22.913053]   Section: Magical Artifacts -> Category: magic
+[2025-09-14T19:52:22.913074]   Section: Stormbreaker -> Category: misc
+[2025-09-14T19:52:22.915533]   Section: The Crimson Orb -> Category: misc
+[2025-09-14T19:52:22.916319]   Section: Moonbow -> Category: misc
+[2025-09-14T19:52:22.919536]   Section: Spells and Abilities -> Category: magic
+[2025-09-14T19:52:22.919557]   Section: Shadow Step -> Category: misc
+[2025-09-14T19:52:22.921092]   Section: Flame Lance -> Category: misc
+[2025-09-14T19:52:22.922636]   Section: Divine Shield -> Category: misc
+[2025-09-14T19:52:22.923526] Processed source/sample_magic.md: 21 entities extracted
+[2025-09-14T19:52:22.924253] Saved provenance index: logs/provenance_index.json

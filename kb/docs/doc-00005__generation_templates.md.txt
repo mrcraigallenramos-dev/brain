@@ -1,0 +1,69 @@
+# Generation Templates for Confluence Chronicles
+
+## Character Expansion Templates
+
+### Character Background Template
+**Prompt:** "Write a 600-800 word character background for {character_name}, focusing on their {core_trauma} and how it shaped their {emotional_arc}. Include specific details about their {age_approx} appearance, mannerisms, and early life experiences that explain their current motivations."
+
+**Elements to Include:**
+- Physical description and age indicators
+- Childhood/formative experiences
+- The traumatic event that defines them
+- How trauma manifests in current behavior
+- Key relationships that shaped them
+- Current emotional state and arc trajectory
+
+### Character Relationships Template
+**Prompt:** "Develop the relationship dynamics between {character_name} and {related_character}. Write 400-500 words exploring their shared history, current tension/bond, and how their relationship will evolve through {arc_beats}."
+
+### Character Scene Template
+**Prompt:** "Write a 600-word scene that reveals {character_name}'s {core_trauma} through interaction with {setting}. Focus on {sensory_details} and internal monologue that shows rather than tells their emotional state."
+
+## Location Expansion Templates
+
+### Location Culture Template
+**Prompt:** "Expand the cultural details of {location_name}. Write 500-700 words describing the daily life, customs, social hierarchy, and unique traditions. Include how the {environment} shapes the culture and what role this location plays in the broader story."
+
+### Location Atmosphere Template  
+**Prompt:** "Write a 400-600 word atmospheric description of {location_name}, focusing on sensory details that convey the {mood} and {significance}. Include how the location affects characters emotionally and what hidden secrets it might hold."
+
+### Location History Template
+**Prompt:** "Chronicle the history of {location_name} in 600-800 words. Include founding events, major conflicts, cultural shifts, and how past events still influence the present. Connect to broader story themes and character backstories."
+
+## Magic System Templates
+
+### Magic Rules Template
+**Prompt:** "Detail the rules and limitations of {magic_type}. Write 400-600 words explaining how it works, what it costs the user, physical/mental effects, and specific examples of use. Include sensory descriptions of casting and effects."
+
+### Magic Example Template
+**Prompt:** "Write a 500-700 word scene demonstrating {magic_type} in action. Show the costs, limitations, and consequences through character experience. Include detailed sensory descriptions and emotional impact."
+
+## Scene Development Templates
+
+### Scene Beat Template
+**Prompt:** "Expand the scene '{scene_name}' into a full dramatic beat. Write 700-900 words focusing on {objective} while maintaining {emotional_focus}. Include dialogue, action, and character development that advances the overall arc."
+
+### Scene Conflict Template
+**Prompt:** "Write a 600-800 word scene where characters face {conflict_type} in {setting}. Focus on {stakes} and ensure each character's motivations create genuine tension that reveals personality."
+
+## Writing Guidelines
+
+### Sensory Details
+- Always include at least 3 senses in descriptions
+- Use specific, concrete imagery over abstract concepts
+- Ground fantastical elements in familiar sensory experience
+
+### Character Voice
+- Maintain consistent voice and personality
+- Show emotional states through action and dialogue
+- Use internal monologue sparingly but effectively
+
+### World Building
+- Every detail should serve story or character
+- Build naturally through character interaction with world
+- Maintain consistency with established lore
+
+### Conflict and Tension
+- Every scene needs internal and external conflict
+- Characters should want something specific
+- Opposition should be meaningful and character-driven

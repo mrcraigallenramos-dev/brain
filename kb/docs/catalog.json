@@ -1,0 +1,220 @@
+{
+  "series": [
+    {
+      "code": "S1",
+      "title": "Echoes of the God Shock",
+      "novellas": [
+        {
+          "code": "S1.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S1.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S1.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S1.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S1.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    },
+    {
+      "code": "S2",
+      "title": "Glass Harmonics",
+      "novellas": [
+        {
+          "code": "S2.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S2.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S2.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S2.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S2.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    },
+    {
+      "code": "S3",
+      "title": "Tessellated War",
+      "novellas": [
+        {
+          "code": "S3.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S3.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S3.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S3.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S3.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    },
+    {
+      "code": "S4",
+      "title": "Fault Convergence",
+      "novellas": [
+        {
+          "code": "S4.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S4.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S4.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S4.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S4.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    },
+    {
+      "code": "S5",
+      "title": "Resonant Horizon",
+      "novellas": [
+        {
+          "code": "S5.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S5.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S5.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S5.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S5.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    },
+    {
+      "code": "S6",
+      "title": "Final Superposition",
+      "novellas": [
+        {
+          "code": "S6.N1",
+          "title": "Novella 1",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S6.N2",
+          "title": "Novella 2",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S6.N3",
+          "title": "Novella 3",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S6.N4",
+          "title": "Novella 4",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        },
+        {
+          "code": "S6.N5",
+          "title": "Novella 5",
+          "chapters": 8,
+          "beats_per_chapter": 4
+        }
+      ]
+    }
+  ]
+}

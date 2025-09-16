@@ -1,0 +1,37 @@
+# Magic System
+
+## Schools of Magic
+
+### Shadow Magic
+Shadow Magic draws power from the Shadow Realm and allows practitioners to manipulate darkness, create illusions, and travel through shadows. It is considered dangerous due to its corrupting influence.
+
+### Elemental Magic
+Elemental Magic harnesses the power of fire, water, earth, and air. Most mages specialize in one element, though rare archmages can master multiple elements.
+
+### Blood Magic
+Blood Magic is a forbidden art that uses life force as its power source. Practitioners can heal or harm, but at great personal cost. It is banned in most civilized lands.
+
+### Divine Magic
+Divine Magic is granted by the gods to their faithful servants. Paladins and clerics channel divine power to heal, protect, and smite evil.
+
+## Magical Artifacts
+
+### Stormbreaker
+Stormbreaker is Marcus's legendary hammer, forged from meteoric iron and blessed by the Storm God. It can summon lightning and shatter the strongest defenses.
+
+### The Crimson Orb
+The Crimson Orb is a powerful artifact that amplifies blood magic. It is said to contain the essence of an ancient vampire lord and corrupts those who use it.
+
+### Moonbow
+Moonbow is Elara's enchanted bow, carved from a branch of the World Tree. Its arrows never miss their intended target and can pierce magical defenses.
+
+## Spells and Abilities
+
+### Shadow Step
+Shadow Step allows the caster to instantly teleport through shadows over short distances. Overuse can lead to shadow corruption.
+
+### Flame Lance
+Flame Lance creates a spear of pure fire that can be hurled at enemies. Master fire mages can create multiple lances simultaneously.
+
+### Divine Shield
+Divine Shield creates a barrier of holy light that protects against both physical and magical attacks. The strength depends on the caster's faith.

@@ -1,0 +1,1230 @@
+{
+  "generated_at": "2025-09-14T19:57:47.028566",
+  "summary": {
+    "total_gaps": 60,
+    "high_priority_gaps": 28,
+    "entities_with_gaps": 6,
+    "high_priority_entities": 6,
+    "gap_by_category": {
+      "characters": 22,
+      "locations": 20,
+      "magic": 18
+    },
+    "gap_by_type": {
+      "missing_core_trauma": 2,
+      "missing_emotional_arc": 2,
+      "missing_backstory": 2,
+      "missing_motivations": 2,
+      "missing_arc_beats": 2,
+      "missing_relationships": 2,
+      "missing_appearances": 2,
+      "missing_key_scenes": 2,
+      "missing_age_approx": 2,
+      "missing_defining_moments": 2,
+      "short_description": 6,
+      "missing_culture": 2,
+      "missing_environment": 2,
+      "missing_role_in_story": 2,
+      "missing_cultural_details": 2,
+      "missing_atmosphere": 2,
+      "missing_notable_landmarks": 2,
+      "missing_history": 2,
+      "missing_key_locations": 2,
+      "missing_governance": 2,
+      "missing_rules": 2,
+      "missing_costs": 2,
+      "missing_limitations": 2,
+      "missing_sensory_descriptors": 2,
+      "missing_famous_examples": 2,
+      "missing_origin": 2,
+      "missing_applications": 2,
+      "missing_practitioners": 2
+    }
+  },
+  "top_20_priority_gaps": [
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_core_trauma",
+      "description": "Missing required field: core_trauma",
+      "priority": 10,
+      "suggested_action": "Add core_trauma information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_core_trauma",
+      "description": "Missing required field: core_trauma",
+      "priority": 10,
+      "suggested_action": "Add core_trauma information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_emotional_arc",
+      "description": "Missing required field: emotional_arc",
+      "priority": 9,
+      "suggested_action": "Add emotional_arc information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_emotional_arc",
+      "description": "Missing required field: emotional_arc",
+      "priority": 9,
+      "suggested_action": "Add emotional_arc information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_backstory",
+      "description": "Missing required field: backstory",
+      "priority": 8,
+      "suggested_action": "Add backstory information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_motivations",
+      "description": "Missing required field: motivations",
+      "priority": 8,
+      "suggested_action": "Add motivations information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_arc_beats",
+      "description": "Missing or empty list field: arc_beats",
+      "priority": 8,
+      "suggested_action": "Add items to arc_beats list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_backstory",
+      "description": "Missing required field: backstory",
+      "priority": 8,
+      "suggested_action": "Add backstory information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_motivations",
+      "description": "Missing required field: motivations",
+      "priority": 8,
+      "suggested_action": "Add motivations information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_arc_beats",
+      "description": "Missing or empty list field: arc_beats",
+      "priority": 8,
+      "suggested_action": "Add items to arc_beats list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_relationships",
+      "description": "Missing required field: relationships",
+      "priority": 7,
+      "suggested_action": "Add relationships information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_relationships",
+      "description": "Missing required field: relationships",
+      "priority": 7,
+      "suggested_action": "Add relationships information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_appearances",
+      "description": "Missing required field: appearances",
+      "priority": 6,
+      "suggested_action": "Add appearances information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_key_scenes",
+      "description": "Missing or empty list field: key_scenes",
+      "priority": 6,
+      "suggested_action": "Add items to key_scenes list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_appearances",
+      "description": "Missing required field: appearances",
+      "priority": 6,
+      "suggested_action": "Add appearances information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_key_scenes",
+      "description": "Missing or empty list field: key_scenes",
+      "priority": 6,
+      "suggested_action": "Add items to key_scenes list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_age_approx",
+      "description": "Missing required field: age_approx",
+      "priority": 5,
+      "suggested_action": "Add age_approx information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_defining_moments",
+      "description": "Missing or empty list field: defining_moments",
+      "priority": 5,
+      "suggested_action": "Add items to defining_moments list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_age_approx",
+      "description": "Missing required field: age_approx",
+      "priority": 5,
+      "suggested_action": "Add age_approx information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_defining_moments",
+      "description": "Missing or empty list field: defining_moments",
+      "priority": 5,
+      "suggested_action": "Add items to defining_moments list",
+      "entity_total_priority": 76
+    }
+  ],
+  "all_gaps": [
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_core_trauma",
+      "description": "Missing required field: core_trauma",
+      "priority": 10,
+      "suggested_action": "Add core_trauma information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_core_trauma",
+      "description": "Missing required field: core_trauma",
+      "priority": 10,
+      "suggested_action": "Add core_trauma information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_emotional_arc",
+      "description": "Missing required field: emotional_arc",
+      "priority": 9,
+      "suggested_action": "Add emotional_arc information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_emotional_arc",
+      "description": "Missing required field: emotional_arc",
+      "priority": 9,
+      "suggested_action": "Add emotional_arc information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_backstory",
+      "description": "Missing required field: backstory",
+      "priority": 8,
+      "suggested_action": "Add backstory information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_motivations",
+      "description": "Missing required field: motivations",
+      "priority": 8,
+      "suggested_action": "Add motivations information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_arc_beats",
+      "description": "Missing or empty list field: arc_beats",
+      "priority": 8,
+      "suggested_action": "Add items to arc_beats list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_backstory",
+      "description": "Missing required field: backstory",
+      "priority": 8,
+      "suggested_action": "Add backstory information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_motivations",
+      "description": "Missing required field: motivations",
+      "priority": 8,
+      "suggested_action": "Add motivations information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_arc_beats",
+      "description": "Missing or empty list field: arc_beats",
+      "priority": 8,
+      "suggested_action": "Add items to arc_beats list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_relationships",
+      "description": "Missing required field: relationships",
+      "priority": 7,
+      "suggested_action": "Add relationships information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_relationships",
+      "description": "Missing required field: relationships",
+      "priority": 7,
+      "suggested_action": "Add relationships information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_appearances",
+      "description": "Missing required field: appearances",
+      "priority": 6,
+      "suggested_action": "Add appearances information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_key_scenes",
+      "description": "Missing or empty list field: key_scenes",
+      "priority": 6,
+      "suggested_action": "Add items to key_scenes list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_appearances",
+      "description": "Missing required field: appearances",
+      "priority": 6,
+      "suggested_action": "Add appearances information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_key_scenes",
+      "description": "Missing or empty list field: key_scenes",
+      "priority": 6,
+      "suggested_action": "Add items to key_scenes list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_age_approx",
+      "description": "Missing required field: age_approx",
+      "priority": 5,
+      "suggested_action": "Add age_approx information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "missing_defining_moments",
+      "description": "Missing or empty list field: defining_moments",
+      "priority": 5,
+      "suggested_action": "Add items to defining_moments list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_age_approx",
+      "description": "Missing required field: age_approx",
+      "priority": 5,
+      "suggested_action": "Add age_approx information to entity",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "missing_defining_moments",
+      "description": "Missing or empty list field: defining_moments",
+      "priority": 5,
+      "suggested_action": "Add items to defining_moments list",
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "category": "characters",
+      "gap_type": "short_description",
+      "description": "Description too short: 72 chars (min 200)",
+      "priority": 4,
+      "suggested_action": "Expand description to at least 200 characters",
+      "current_length": 72,
+      "target_length": 200,
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "char_marcus_ironforge",
+      "entity_name": "Marcus Ironforge",
+      "category": "characters",
+      "gap_type": "short_description",
+      "description": "Description too short: 71 chars (min 200)",
+      "priority": 4,
+      "suggested_action": "Expand description to at least 200 characters",
+      "current_length": 71,
+      "target_length": 200,
+      "entity_total_priority": 76
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_culture",
+      "description": "Missing required field: culture",
+      "priority": 9,
+      "suggested_action": "Add culture information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_culture",
+      "description": "Missing required field: culture",
+      "priority": 9,
+      "suggested_action": "Add culture information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_environment",
+      "description": "Missing required field: environment",
+      "priority": 8,
+      "suggested_action": "Add environment information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_environment",
+      "description": "Missing required field: environment",
+      "priority": 8,
+      "suggested_action": "Add environment information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_role_in_story",
+      "description": "Missing required field: role_in_story",
+      "priority": 7,
+      "suggested_action": "Add role_in_story information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_cultural_details",
+      "description": "Missing or empty list field: cultural_details",
+      "priority": 7,
+      "suggested_action": "Add items to cultural_details list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_role_in_story",
+      "description": "Missing required field: role_in_story",
+      "priority": 7,
+      "suggested_action": "Add role_in_story information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_cultural_details",
+      "description": "Missing or empty list field: cultural_details",
+      "priority": 7,
+      "suggested_action": "Add items to cultural_details list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_atmosphere",
+      "description": "Missing required field: atmosphere",
+      "priority": 6,
+      "suggested_action": "Add atmosphere information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_notable_landmarks",
+      "description": "Missing or empty list field: notable_landmarks",
+      "priority": 6,
+      "suggested_action": "Add items to notable_landmarks list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_atmosphere",
+      "description": "Missing required field: atmosphere",
+      "priority": 6,
+      "suggested_action": "Add atmosphere information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_notable_landmarks",
+      "description": "Missing or empty list field: notable_landmarks",
+      "priority": 6,
+      "suggested_action": "Add items to notable_landmarks list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_history",
+      "description": "Missing required field: history",
+      "priority": 5,
+      "suggested_action": "Add history information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_key_locations",
+      "description": "Missing or empty list field: key_locations",
+      "priority": 5,
+      "suggested_action": "Add items to key_locations list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_history",
+      "description": "Missing required field: history",
+      "priority": 5,
+      "suggested_action": "Add history information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_key_locations",
+      "description": "Missing or empty list field: key_locations",
+      "priority": 5,
+      "suggested_action": "Add items to key_locations list",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "missing_governance",
+      "description": "Missing required field: governance",
+      "priority": 4,
+      "suggested_action": "Add governance information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_goldenhaven",
+      "entity_name": "Goldenhaven",
+      "category": "locations",
+      "gap_type": "short_description",
+      "description": "Description too short: 59 chars (min 150)",
+      "priority": 4,
+      "suggested_action": "Expand description to at least 150 characters",
+      "current_length": 59,
+      "target_length": 150,
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "missing_governance",
+      "description": "Missing required field: governance",
+      "priority": 4,
+      "suggested_action": "Add governance information to entity",
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "loc_shadow_realm",
+      "entity_name": "The Shadow Realm",
+      "category": "locations",
+      "gap_type": "short_description",
+      "description": "Description too short: 65 chars (min 150)",
+      "priority": 4,
+      "suggested_action": "Expand description to at least 150 characters",
+      "current_length": 65,
+      "target_length": 150,
+      "entity_total_priority": 61
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_rules",
+      "description": "Missing required field: rules",
+      "priority": 10,
+      "suggested_action": "Add rules information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_rules",
+      "description": "Missing required field: rules",
+      "priority": 10,
+      "suggested_action": "Add rules information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_costs",
+      "description": "Missing required field: costs",
+      "priority": 9,
+      "suggested_action": "Add costs information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_costs",
+      "description": "Missing required field: costs",
+      "priority": 9,
+      "suggested_action": "Add costs information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_limitations",
+      "description": "Missing required field: limitations",
+      "priority": 8,
+      "suggested_action": "Add limitations information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_limitations",
+      "description": "Missing required field: limitations",
+      "priority": 8,
+      "suggested_action": "Add limitations information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_sensory_descriptors",
+      "description": "Missing required field: sensory_descriptors",
+      "priority": 7,
+      "suggested_action": "Add sensory_descriptors information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_sensory_descriptors",
+      "description": "Missing required field: sensory_descriptors",
+      "priority": 7,
+      "suggested_action": "Add sensory_descriptors information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_famous_examples",
+      "description": "Missing or empty list field: famous_examples",
+      "priority": 6,
+      "suggested_action": "Add items to famous_examples list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_famous_examples",
+      "description": "Missing or empty list field: famous_examples",
+      "priority": 6,
+      "suggested_action": "Add items to famous_examples list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_origin",
+      "description": "Missing required field: origin",
+      "priority": 5,
+      "suggested_action": "Add origin information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_applications",
+      "description": "Missing or empty list field: applications",
+      "priority": 5,
+      "suggested_action": "Add items to applications list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_origin",
+      "description": "Missing required field: origin",
+      "priority": 5,
+      "suggested_action": "Add origin information to entity",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_applications",
+      "description": "Missing or empty list field: applications",
+      "priority": 5,
+      "suggested_action": "Add items to applications list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "missing_practitioners",
+      "description": "Missing or empty list field: practitioners",
+      "priority": 4,
+      "suggested_action": "Add items to practitioners list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "missing_practitioners",
+      "description": "Missing or empty list field: practitioners",
+      "priority": 4,
+      "suggested_action": "Add items to practitioners list",
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "category": "magic",
+      "gap_type": "short_description",
+      "description": "Description too short: 80 chars (min 100)",
+      "priority": 3,
+      "suggested_action": "Expand description to at least 100 characters",
+      "current_length": 80,
+      "target_length": 100,
+      "entity_total_priority": 57
+    },
+    {
+      "entity_id": "magic_stormbreaker",
+      "entity_name": "Stormbreaker",
+      "category": "magic",
+      "gap_type": "short_description",
+      "description": "Description too short: 72 chars (min 100)",
+      "priority": 3,
+      "suggested_action": "Expand description to at least 100 characters",
+      "current_length": 72,
+      "target_length": 100,
+      "entity_total_priority": 57
+    }
+  ],
+  "recommendations": {
+    "immediate_action": [
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_core_trauma",
+        "description": "Missing required field: core_trauma",
+        "priority": 10,
+        "suggested_action": "Add core_trauma information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_core_trauma",
+        "description": "Missing required field: core_trauma",
+        "priority": 10,
+        "suggested_action": "Add core_trauma information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_emotional_arc",
+        "description": "Missing required field: emotional_arc",
+        "priority": 9,
+        "suggested_action": "Add emotional_arc information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_emotional_arc",
+        "description": "Missing required field: emotional_arc",
+        "priority": 9,
+        "suggested_action": "Add emotional_arc information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_backstory",
+        "description": "Missing required field: backstory",
+        "priority": 8,
+        "suggested_action": "Add backstory information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_motivations",
+        "description": "Missing required field: motivations",
+        "priority": 8,
+        "suggested_action": "Add motivations information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_arc_beats",
+        "description": "Missing or empty list field: arc_beats",
+        "priority": 8,
+        "suggested_action": "Add items to arc_beats list",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_backstory",
+        "description": "Missing required field: backstory",
+        "priority": 8,
+        "suggested_action": "Add backstory information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_motivations",
+        "description": "Missing required field: motivations",
+        "priority": 8,
+        "suggested_action": "Add motivations information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_arc_beats",
+        "description": "Missing or empty list field: arc_beats",
+        "priority": 8,
+        "suggested_action": "Add items to arc_beats list",
+        "entity_total_priority": 76
+      }
+    ],
+    "next_phase": [
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_relationships",
+        "description": "Missing required field: relationships",
+        "priority": 7,
+        "suggested_action": "Add relationships information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_relationships",
+        "description": "Missing required field: relationships",
+        "priority": 7,
+        "suggested_action": "Add relationships information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_appearances",
+        "description": "Missing required field: appearances",
+        "priority": 6,
+        "suggested_action": "Add appearances information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_key_scenes",
+        "description": "Missing or empty list field: key_scenes",
+        "priority": 6,
+        "suggested_action": "Add items to key_scenes list",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_appearances",
+        "description": "Missing required field: appearances",
+        "priority": 6,
+        "suggested_action": "Add appearances information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_key_scenes",
+        "description": "Missing or empty list field: key_scenes",
+        "priority": 6,
+        "suggested_action": "Add items to key_scenes list",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_age_approx",
+        "description": "Missing required field: age_approx",
+        "priority": 5,
+        "suggested_action": "Add age_approx information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "missing_defining_moments",
+        "description": "Missing or empty list field: defining_moments",
+        "priority": 5,
+        "suggested_action": "Add items to defining_moments list",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_age_approx",
+        "description": "Missing required field: age_approx",
+        "priority": 5,
+        "suggested_action": "Add age_approx information to entity",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "missing_defining_moments",
+        "description": "Missing or empty list field: defining_moments",
+        "priority": 5,
+        "suggested_action": "Add items to defining_moments list",
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "loc_goldenhaven",
+        "entity_name": "Goldenhaven",
+        "category": "locations",
+        "gap_type": "missing_role_in_story",
+        "description": "Missing required field: role_in_story",
+        "priority": 7,
+        "suggested_action": "Add role_in_story information to entity",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_goldenhaven",
+        "entity_name": "Goldenhaven",
+        "category": "locations",
+        "gap_type": "missing_cultural_details",
+        "description": "Missing or empty list field: cultural_details",
+        "priority": 7,
+        "suggested_action": "Add items to cultural_details list",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_shadow_realm",
+        "entity_name": "The Shadow Realm",
+        "category": "locations",
+        "gap_type": "missing_role_in_story",
+        "description": "Missing required field: role_in_story",
+        "priority": 7,
+        "suggested_action": "Add role_in_story information to entity",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_shadow_realm",
+        "entity_name": "The Shadow Realm",
+        "category": "locations",
+        "gap_type": "missing_cultural_details",
+        "description": "Missing or empty list field: cultural_details",
+        "priority": 7,
+        "suggested_action": "Add items to cultural_details list",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_goldenhaven",
+        "entity_name": "Goldenhaven",
+        "category": "locations",
+        "gap_type": "missing_atmosphere",
+        "description": "Missing required field: atmosphere",
+        "priority": 6,
+        "suggested_action": "Add atmosphere information to entity",
+        "entity_total_priority": 61
+      }
+    ],
+    "future_improvement": [
+      {
+        "entity_id": "char_lyra_shadowmend",
+        "entity_name": "Lyra Shadowmend",
+        "category": "characters",
+        "gap_type": "short_description",
+        "description": "Description too short: 72 chars (min 200)",
+        "priority": 4,
+        "suggested_action": "Expand description to at least 200 characters",
+        "current_length": 72,
+        "target_length": 200,
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "char_marcus_ironforge",
+        "entity_name": "Marcus Ironforge",
+        "category": "characters",
+        "gap_type": "short_description",
+        "description": "Description too short: 71 chars (min 200)",
+        "priority": 4,
+        "suggested_action": "Expand description to at least 200 characters",
+        "current_length": 71,
+        "target_length": 200,
+        "entity_total_priority": 76
+      },
+      {
+        "entity_id": "loc_goldenhaven",
+        "entity_name": "Goldenhaven",
+        "category": "locations",
+        "gap_type": "missing_governance",
+        "description": "Missing required field: governance",
+        "priority": 4,
+        "suggested_action": "Add governance information to entity",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_goldenhaven",
+        "entity_name": "Goldenhaven",
+        "category": "locations",
+        "gap_type": "short_description",
+        "description": "Description too short: 59 chars (min 150)",
+        "priority": 4,
+        "suggested_action": "Expand description to at least 150 characters",
+        "current_length": 59,
+        "target_length": 150,
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_shadow_realm",
+        "entity_name": "The Shadow Realm",
+        "category": "locations",
+        "gap_type": "missing_governance",
+        "description": "Missing required field: governance",
+        "priority": 4,
+        "suggested_action": "Add governance information to entity",
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "loc_shadow_realm",
+        "entity_name": "The Shadow Realm",
+        "category": "locations",
+        "gap_type": "short_description",
+        "description": "Description too short: 65 chars (min 150)",
+        "priority": 4,
+        "suggested_action": "Expand description to at least 150 characters",
+        "current_length": 65,
+        "target_length": 150,
+        "entity_total_priority": 61
+      },
+      {
+        "entity_id": "magic_shadow_magic",
+        "entity_name": "Shadow Magic",
+        "category": "magic",
+        "gap_type": "missing_practitioners",
+        "description": "Missing or empty list field: practitioners",
+        "priority": 4,
+        "suggested_action": "Add items to practitioners list",
+        "entity_total_priority": 57
+      },
+      {
+        "entity_id": "magic_stormbreaker",
+        "entity_name": "Stormbreaker",
+        "category": "magic",
+        "gap_type": "missing_practitioners",
+        "description": "Missing or empty list field: practitioners",
+        "priority": 4,
+        "suggested_action": "Add items to practitioners list",
+        "entity_total_priority": 57
+      },
+      {
+        "entity_id": "magic_shadow_magic",
+        "entity_name": "Shadow Magic",
+        "category": "magic",
+        "gap_type": "short_description",
+        "description": "Description too short: 80 chars (min 100)",
+        "priority": 3,
+        "suggested_action": "Expand description to at least 100 characters",
+        "current_length": 80,
+        "target_length": 100,
+        "entity_total_priority": 57
+      },
+      {
+        "entity_id": "magic_stormbreaker",
+        "entity_name": "Stormbreaker",
+        "category": "magic",
+        "gap_type": "short_description",
+        "description": "Description too short: 72 chars (min 100)",
+        "priority": 3,
+        "suggested_action": "Expand description to at least 100 characters",
+        "current_length": 72,
+        "target_length": 100,
+        "entity_total_priority": 57
+      }
+    ]
+  }
+}

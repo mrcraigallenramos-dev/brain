@@ -1,0 +1,13 @@
+{
+  "model_type": "openai",
+  "model_name": "text-embedding-ada-002",
+  "embedding_dimension": 1536,
+  "total_chunks": 7,
+  "created_at": "2025-09-14T20:42:39.590673",
+  "format": "normalized_vectors",
+  "files": {
+    "embeddings_jsonl": "embeddings.jsonl",
+    "embeddings_numpy": "embeddings.npy",
+    "chunk_mapping": "chunk_mapping.json"
+  }
+}

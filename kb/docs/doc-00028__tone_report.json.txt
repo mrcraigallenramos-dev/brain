@@ -1,0 +1,95 @@
+{
+  "generated_at": "2025-09-14T20:13:37.622612",
+  "files_analyzed": 2,
+  "entities_analyzed": 2,
+  "average_tone_score": 81.87593681540413,
+  "conformance_rate": 100.0,
+  "target_conformance": 85.0,
+  "passes_conformance": true,
+  "total_issues": 1,
+  "issues_by_severity": {
+    "low": 1
+  },
+  "issues_by_type": {
+    "insufficient_romance": 1
+  },
+  "entity_analyses": [
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "entity_name": "Lyra Shadowmend",
+      "total_drafts": 1,
+      "draft_analyses": [
+        {
+          "draft_id": "draft_lyra_background",
+          "tone_analysis": {
+            "word_count": 294,
+            "grimdark_markers": 13,
+            "negative_markers": 1,
+            "romantic_markers": 1,
+            "canonical_markers": 3,
+            "grimdark_density": 4.421768707482993,
+            "negative_density": 0.3401360544217687,
+            "romantic_density": 0.3401360544217687,
+            "canonical_density": 1.0204081632653061,
+            "tone_score": 76.80272108843538
+          },
+          "problematic_phrases": [],
+          "issues": [
+            {
+              "severity": "low",
+              "type": "insufficient_romance",
+              "description": "Low romantic element density: 0.3/100 words",
+              "suggestion": "Add subtle romantic tension or emotional depth"
+            }
+          ],
+          "issue_count": 1
+        }
+      ],
+      "overall_tone_score": 76.80272108843538,
+      "issues_found": 1
+    },
+    {
+      "entity_id": "magic_shadow_magic",
+      "entity_name": "Shadow Magic",
+      "total_drafts": 1,
+      "draft_analyses": [
+        {
+          "draft_id": "draft_shadow_rules",
+          "tone_analysis": {
+            "word_count": 236,
+            "grimdark_markers": 11,
+            "negative_markers": 2,
+            "romantic_markers": 2,
+            "canonical_markers": 2,
+            "grimdark_density": 4.661016949152542,
+            "negative_density": 0.847457627118644,
+            "romantic_density": 0.847457627118644,
+            "canonical_density": 0.847457627118644,
+            "tone_score": 86.94915254237289
+          },
+          "problematic_phrases": [],
+          "issues": [],
+          "issue_count": 0
+        }
+      ],
+      "overall_tone_score": 86.94915254237289,
+      "issues_found": 0
+    }
+  ],
+  "all_issues": [
+    {
+      "entity_id": "char_lyra_shadowmend",
+      "draft_id": "draft_lyra_background",
+      "severity": "low",
+      "issue_type": "insufficient_romance",
+      "description": "Low romantic element density: 0.3/100 words",
+      "suggested_fix": "Add subtle romantic tension or emotional depth",
+      "tone_score": 76.80272108843538,
+      "detected_at": "2025-09-14T20:13:37.618428"
+    }
+  ],
+  "recommendations": [
+    "Add romantic tension to 1 content pieces",
+    "Tone conformance target achieved - ready for editorial review"
+  ]
+}

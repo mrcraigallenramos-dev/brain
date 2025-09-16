@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Character Schema",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "description",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^char_[a-z0-9_]+$",
+      "description": "Unique character identifier"
+    },
+    "name": {
+      "type": "string",
+      "description": "Character's name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "character"
+      ],
+      "description": "Entity category"
+    },
+    "description": {
+      "type": "string",
+      "description": "Character description"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Alternative names or titles"
+    },
+    "affiliations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Groups, factions, or organizations"
+    },
+    "relationships": {
+      "type": "object",
+      "description": "Relationships to other characters"
+    },
+    "attributes": {
+      "type": "object",
+      "description": "Character attributes (age, profession, etc.)"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "file",
+        "section",
+        "line_start",
+        "line_end"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "line_start": {
+          "type": "integer"
+        },
+        "line_end": {
+          "type": "integer"
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Searchable tags"
+    }
+  }
+}

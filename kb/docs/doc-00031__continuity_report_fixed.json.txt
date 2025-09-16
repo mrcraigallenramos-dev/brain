@@ -1,0 +1,148 @@
+{
+  "generated_at": "2025-09-14T20:15:40.098895",
+  "files_analyzed": 2,
+  "total_issues": 13,
+  "issues_by_severity": {
+    "medium": 13
+  },
+  "issues_by_type": {
+    "name_inconsistency": 12,
+    "age_inconsistency": 1
+  },
+  "all_issues": [
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Lyra' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:15:40.090413"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Lyra Shadowmend' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:15:40.090447"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:15:40.090455"
+    },
+    {
+      "severity": "medium",
+      "category": "character",
+      "entity_id": "char_lyra_shadowmend",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadowmend' used but not in canonical sources",
+      "location": "Draft: draft_lyra_background",
+      "suggested_fix": "Use canonical name 'Lyra Shadowmend' consistently",
+      "detected_at": "2025-09-14T20:15:40.090462"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow Realm' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098410"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098440"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098447"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_rules",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098452"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow' used but not in canonical sources",
+      "location": "Draft: draft_shadow_emotional_bonds",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098575"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Shadow Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_emotional_bonds",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098580"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'Magic' used but not in canonical sources",
+      "location": "Draft: draft_shadow_emotional_bonds",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098585"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "name_inconsistency",
+      "description": "Name variation 'The Shadow' used but not in canonical sources",
+      "location": "Draft: draft_shadow_emotional_bonds",
+      "suggested_fix": "Use canonical name 'Shadow Magic' consistently",
+      "detected_at": "2025-09-14T20:15:40.098589"
+    },
+    {
+      "severity": "medium",
+      "category": "magic",
+      "entity_id": "magic_shadow_magic",
+      "issue_type": "age_inconsistency",
+      "description": "Multiple different ages referenced: [1, 2, 3, 4]",
+      "location": "Multiple drafts",
+      "suggested_fix": "Establish consistent character age across all content",
+      "detected_at": "2025-09-14T20:15:40.098847"
+    }
+  ],
+  "high_severity_issues": [],
+  "recommendations": [
+    "Establish canonical name usage guidelines"
+  ]
+}

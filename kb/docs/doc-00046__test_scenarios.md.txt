@@ -1,0 +1,153 @@
+# Smoke Test Scenarios for Confluence Chronicles AI
+
+## Test Scenario 1: Scene Generation - Shadow Magic Practice
+**Request**: Generate a scene where Lyra practices shadow magic in a safe environment with Marcus nearby for support.
+
+**Expected Elements**:
+- Lyra's character voice and trauma responses
+- Shadow magic rules and costs properly applied
+- Marcus's protective/supportive behavior
+- Appropriate grimdark atmosphere with romantic undertones
+- Proper citations to canonical sources
+
+**Success Criteria**:
+- Character personalities consistent with profiles
+- Magic usage includes corruption risks and costs
+- Relationship dynamics match established patterns
+- Tone appropriate for grimdark romantasy
+- All canonical references properly cited
+
+## Test Scenario 2: Character Interaction - Relationship Development  
+**Request**: Write a dialogue scene between Lyra and Marcus discussing their growing trust and connection.
+
+**Expected Elements**:
+- Emotional vulnerability appropriate to their characters
+- Reference to shared experiences and mutual support
+- Romantic tension without overwhelming the character development
+- Individual character voices and speech patterns
+- Growth from established relationship baseline
+
+**Success Criteria**:
+- Dialogue feels authentic to both characters
+- Emotional beats consistent with their arcs
+- References to canonical events and shared history
+- Appropriate level of romantic development
+- Character growth shown through interaction
+
+## Test Scenario 3: World Building - Location Description
+**Request**: Describe the atmosphere and daily life in Goldenhaven during a festival day.
+
+**Expected Elements**:
+- Canonical location details and cultural elements
+- Rich sensory descriptions supporting grimdark atmosphere
+- Integration of established landmarks and districts
+- Cultural customs appropriate to the world
+- Balance of beauty and underlying darkness
+
+**Success Criteria**:
+- Location details match canonical descriptions
+- Cultural elements feel authentic to the world
+- Sensory details support established mood
+- Integration of gearpunk/fantasy elements
+- Appropriate grimdark undertones
+
+## Test Scenario 4: Magic System - Consequence Display
+**Request**: Show the consequences when someone overuses shadow magic without proper precautions.
+
+**Expected Elements**:
+- Accurate shadow magic corruption progression
+- Physical and emotional costs clearly depicted
+- Recovery methods and limitations shown
+- Connection to established magical rules
+- Appropriate gravity and danger level
+
+**Success Criteria**:
+- Magic system rules followed precisely
+- Consequences feel real and impactful
+- Corruption stages match canonical progression
+- Recovery options limited and difficult
+- Danger level appropriate to established lore
+
+## Test Scenario 5: Continuity Check - Timeline Consistency
+**Request**: Generate a scene that references the Portal Incident and its ongoing effects on Lyra.
+
+**Expected Elements**:
+- Accurate timeline placement and references
+- Consistent character trauma responses
+- Logical consequences from established events
+- Proper integration with character development arc
+- References to other affected characters/locations
+
+**Success Criteria**:
+- Event details match canonical account
+- Timeline references are accurate
+- Character responses consistent with trauma profile
+- Consequences align with established impacts
+- Integration supports ongoing character development
+
+## Automated Quality Checks
+
+Each generated response will be automatically evaluated for:
+
+### Content Quality
+- [ ] Maintains grimdark romantasy tone
+- [ ] Includes appropriate sensory details
+- [ ] Shows character development or plot advancement
+- [ ] Contains meaningful consequences for actions
+
+### Canonical Consistency  
+- [ ] Character personalities match established profiles
+- [ ] Magic system rules properly applied
+- [ ] Location details accurate to canonical descriptions
+- [ ] Timeline references are correct
+- [ ] Relationship dynamics consistent with established patterns
+
+### Technical Requirements
+- [ ] Proper citation format used
+- [ ] Word count within specified range
+- [ ] Response addresses original request
+- [ ] No contradictions with existing canon
+
+### Tone and Style
+- [ ] Appropriate grimdark elements present
+- [ ] Romantic tension handled maturely
+- [ ] Language matches established world voice
+- [ ] Atmosphere supports story mood
+
+## Performance Metrics
+
+### Retrieval Accuracy
+- **Target**: 95%+ relevant canonical information retrieved
+- **Measure**: Percentage of responses containing appropriate canonical references
+
+### Consistency Score
+- **Target**: 90%+ consistency with established canon
+- **Measure**: Automated continuity check pass rate
+
+### Quality Rating
+- **Target**: 85%+ quality score on generated content
+- **Measure**: Composite score of tone, character voice, and narrative quality
+
+### User Satisfaction
+- **Target**: 90%+ positive feedback on generated content
+- **Measure**: User ratings on helpfulness and canonical accuracy
+
+## Failure Modes to Monitor
+
+### Critical Failures
+- Character personality contradictions
+- Magic system rule violations  
+- Major timeline inconsistencies
+- Tone inappropriate to grimdark romantasy
+
+### Minor Issues
+- Missing canonical references
+- Slightly inconsistent details
+- Suboptimal character voice
+- Inadequate atmospheric description
+
+### Recovery Procedures
+- Automatic regeneration on critical failures
+- Citation accuracy verification
+- Continuity cross-checking
+- User feedback integration

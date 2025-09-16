@@ -1,0 +1,162 @@
+{
+  "populated_at": "2025-09-14T20:44:08.866082",
+  "provider": "chroma",
+  "collection_info": {
+    "collection_name": "confluence_chronicles_canon",
+    "document_count": 7,
+    "embedding_dimension": 1536,
+    "status": "populated"
+  },
+  "embedding_info": {
+    "model_type": "openai",
+    "model_name": "text-embedding-ada-002",
+    "embedding_dimension": 1536,
+    "total_chunks": 7,
+    "created_at": "2025-09-14T20:42:39.590673",
+    "format": "normalized_vectors",
+    "files": {
+      "embeddings_jsonl": "embeddings.jsonl",
+      "embeddings_numpy": "embeddings.npy",
+      "chunk_mapping": "chunk_mapping.json"
+    }
+  },
+  "chunk_count": 7,
+  "config_used": {
+    "vectordb": {
+      "provider": "chroma",
+      "collection_name": "confluence_chronicles_canon",
+      "embedding_dimension": 1536,
+      "similarity_metric": "cosine",
+      "connection": {
+        "host": "localhost",
+        "port": 8000,
+        "api_key": "${VECTOR_DB_API_KEY}"
+      }
+    },
+    "retrieval": {
+      "max_chunks": 8,
+      "min_similarity": 0.7,
+      "chunk_overlap_dedup": true,
+      "max_context_tokens": 8000,
+      "reserve_tokens_for_prompt": 1000,
+      "reserve_tokens_for_response": 1000,
+      "strategy": "hybrid_semantic_keyword",
+      "keyword_weight": 0.3,
+      "semantic_weight": 0.7,
+      "filters": {
+        "novella_boost": 2.0,
+        "character_scene_boost": 1.5,
+        "recency_boost": 1.2,
+        "chunk_type_weights": {
+          "description": 1.0,
+          "backstory": 0.9,
+          "rules": 0.8,
+          "details": 0.7,
+          "history": 0.6
+        }
+      }
+    },
+    "reranking": {
+      "enabled": true,
+      "model": "cross-encoder/ms-marco-TinyBERT-L-2-v2",
+      "max_rerank_candidates": 16,
+      "criteria_weights": {
+        "semantic_relevance": 1.0,
+        "entity_relevance": 0.8,
+        "novella_consistency": 0.6,
+        "content_freshness": 0.3
+      }
+    },
+    "generation": {
+      "scene_generation": {
+        "required_context": [
+          "character_descriptions",
+          "location_details",
+          "relationship_context",
+          "previous_scene_outcomes"
+        ],
+        "preferred_chunks": [
+          "character_emotional_arcs",
+          "location_atmosphere",
+          "magic_system_rules",
+          "established_relationships"
+        ],
+        "max_character_refs": 3,
+        "max_location_refs": 2,
+        "max_magic_refs": 2
+      },
+      "continuity_checks": {
+        "character_consistency": true,
+        "timeline_consistency": true,
+        "magic_rule_consistency": true,
+        "relationship_consistency": true
+      },
+      "output_format": {
+        "include_provenance": true,
+        "include_confidence_scores": true,
+        "include_source_citations": true,
+        "max_output_tokens": 2000
+      }
+    },
+    "prompts": {
+      "system_role": "You are an AI assistant specialized in the Confluence Chronicles, a grimdark romantasy/gearpunk story universe. \nYou have access to a comprehensive canonical knowledge base containing character profiles, world locations, \nmagic systems, events, and scenes.\n\nYour role is to:\n1. Generate new story content that is consistent with established canon\n2. Maintain character voices and relationship dynamics\n3. Respect the grimdark romantasy tone and themes\n4. Ensure magic system rules are followed consistently\n5. Provide proper source citations for all canonical references\n\nAlways prioritize:\n- Emotional depth and character development\n- Realistic consequences for actions\n- Rich sensory details and atmosphere\n- Consistency with established relationships and world rules\n",
+      "retrieval_context_template": "Based on the following canonical information, generate content that maintains consistency:\n\nCANONICAL CONTEXT:\n{retrieved_chunks}\n\nGENERATION REQUEST: {user_query}\n\nRequirements:\n- Maintain established character voices and relationships\n- Follow magic system rules and costs\n- Respect timeline and continuity\n- Include rich sensory details appropriate to grimdark romantasy\n- Cite sources using [Entity_ID] format\n",
+      "scene_generation_template": "Generate a scene for: {scene_description}\n\nREQUIRED CONTEXT:\nCharacters: {character_context}\nLocation: {location_context}\nMagic Systems: {magic_context}\nRelationships: {relationship_context}\n\nScene Requirements:\n- Objective: {scene_objective}\n- Emotional Focus: {emotional_focus}\n- Approximate Length: {target_word_count} words\n- Tone: Grimdark romantasy with appropriate atmosphere\n\nEnsure all character actions are consistent with their established personalities and relationships.\nInclude proper consequences for any magic use according to established rules.\n"
+    },
+    "quality_assurance": {
+      "auto_validation": {
+        "check_character_names": true,
+        "check_location_names": true,
+        "check_magic_consistency": true,
+        "check_relationship_consistency": true
+      },
+      "content_scoring": {
+        "min_canonical_references": 2,
+        "min_word_count": 200,
+        "max_word_count": 2000,
+        "required_tone_markers": [
+          "grimdark",
+          "romantasy"
+        ]
+      },
+      "post_generation": {
+        "run_continuity_check": true,
+        "validate_against_schema": true,
+        "check_citation_accuracy": true
+      }
+    },
+    "logging": {
+      "level": "INFO",
+      "log_retrievals": true,
+      "log_generation_requests": true,
+      "log_quality_scores": true,
+      "performance_monitoring": {
+        "track_retrieval_time": true,
+        "track_generation_time": true,
+        "track_quality_scores": true,
+        "alert_on_low_quality": true
+      }
+    },
+    "development": {
+      "smoke_tests": [
+        "scene_generation_lyra_shadow_magic",
+        "character_interaction_lyra_marcus",
+        "location_description_goldenhaven",
+        "magic_system_shadow_realm_portal"
+      ],
+      "ab_testing": {
+        "enabled": false,
+        "test_variants": [
+          "baseline",
+          "enhanced_context",
+          "improved_reranking"
+        ]
+      },
+      "debug": {
+        "verbose_retrieval": false,
+        "show_chunk_scores": false,
+        "explain_reranking": false
+      }
+    }
+  }
+}

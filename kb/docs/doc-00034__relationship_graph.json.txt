@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-14T20:23:47.627372",
+    "total_entities": 12,
+    "total_relationships": 3,
+    "relationship_types": [
+      "ally",
+      "friend",
+      "mentor",
+      "family",
+      "lover",
+      "enemy",
+      "rival",
+      "neutral",
+      "unknown"
+    ],
+    "relationship_stats": {
+      "ally": 2,
+      "friend": 1,
+      "mentor": 0,
+      "family": 0,
+      "lover": 0,
+      "enemy": 0,
+      "rival": 0,
+      "neutral": 0,
+      "unknown": 0
+    }
+  },
+  "nodes": [
+    {
+      "id": "char_lyra_shadowmend",
+      "name": "Lyra Shadowmend",
+      "category": "characters",
+      "description": "A powerful shadow mage haunted by dimensional magic accident",
+      "connections": 2
+    },
+    {
+      "id": "char_marcus_ironforge",
+      "name": "Marcus Ironforge",
+      "category": "characters",
+      "description": "Master blacksmith and warrior wielding Stormbreaker",
+      "connections": 1
+    },
+    {
+      "id": "char_elara_windwhisper",
+      "name": "Elara Windwhisper",
+      "category": "characters",
+      "description": "Elven ranger with nature magic and archery mastery",
+      "connections": 2
+    },
+    {
+      "id": "loc_goldenhaven",
+      "name": "Goldenhaven",
+      "category": "locations",
+      "description": "Capital city of Western Kingdoms, built on seven hills",
+      "connections": 0
+    },
+    {
+      "id": "loc_shadow_realm",
+      "name": "The Shadow Realm",
+      "category": "locations",
+      "description": "Parallel dimension of darkness and twisted reality",
+      "connections": 0
+    },
+    {
+      "id": "loc_arcane_sanctum",
+      "name": "Arcane Sanctum",
+      "category": "locations",
+      "description": "Premier magical academy and research institution",
+      "connections": 0
+    },
+    {
+      "id": "event_portal_incident",
+      "name": "The Shadow Portal Incident",
+      "category": "events",
+      "description": "Dimensional magic experiment goes wrong, Master Valdris consumed",
+      "connections": 0
+    },
+    {
+      "id": "event_stormbreaker_bonding",
+      "name": "Marcus Claims Stormbreaker",
+      "category": "events",
+      "description": "Marcus proves worthy and bonds with legendary hammer",
+      "connections": 0
+    },
+    {
+      "id": "event_party_formation",
+      "name": "The Party Forms",
+      "category": "events",
+      "description": "Lyra, Marcus, and Elara join forces against common threat",
+      "connections": 0
+    },
+    {
+      "id": "scene_portal_incident",
+      "name": "The Dimensional Rift Opens",
+      "category": "scenes",
+      "description": "Lyra accidentally opens portal, Master Valdris sacrifices himself",
+      "connections": 0
+    },
+    {
+      "id": "scene_stormbreaker_trial",
+      "name": "Trial of the Storm God",
+      "category": "scenes",
+      "description": "Marcus faces divine trial to prove worthy of Stormbreaker",
+      "connections": 0
+    },
+    {
+      "id": "scene_first_meeting",
+      "name": "Fateful Encounter in Goldenhaven",
+      "category": "scenes",
+      "description": "Lyra and Marcus first meet during market district attack",
+      "connections": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "char_lyra_shadowmend",
+      "target": "char_marcus_ironforge",
+      "type": "ally",
+      "strength": 8,
+      "description": "Trusted party member and emotional anchor",
+      "mutual": true,
+      "color": "#4CAF50",
+      "weight": 5
+    },
+    {
+      "source": "char_lyra_shadowmend",
+      "target": "char_elara_windwhisper",
+      "type": "friend",
+      "strength": 6,
+      "description": "Fellow party member, provides guidance",
+      "mutual": true,
+      "color": "#8BC34A",
+      "weight": 4
+    },
+    {
+      "source": "char_elara_windwhisper",
+      "target": "char_marcus_ironforge",
+      "type": "ally",
+      "strength": 5,
+      "description": "Respects his dedication, works well together",
+      "mutual": false,
+      "color": "#4CAF50",
+      "weight": 5
+    }
+  ],
+  "adjacency": {
+    "char_lyra_shadowmend": [
+      {
+        "target": "char_marcus_ironforge",
+        "type": "ally",
+        "strength": 8
+      },
+      {
+        "target": "char_elara_windwhisper",
+        "type": "friend",
+        "strength": 6
+      }
+    ],
+    "char_marcus_ironforge": [
+      {
+        "target": "char_lyra_shadowmend",
+        "type": "ally",
+        "strength": 8
+      }
+    ],
+    "char_elara_windwhisper": [
+      {
+        "target": "char_lyra_shadowmend",
+        "type": "friend",
+        "strength": 6
+      },
+      {
+        "target": "char_marcus_ironforge",
+        "type": "ally",
+        "strength": 5
+      }
+    ],
+    "loc_goldenhaven": [],
+    "loc_shadow_realm": [],
+    "loc_arcane_sanctum": [],
+    "event_portal_incident": [],
+    "event_stormbreaker_bonding": [],
+    "event_party_formation": [],
+    "scene_portal_incident": [],
+    "scene_stormbreaker_trial": [],
+    "scene_first_meeting": []
+  },
+  "relationship_types": {
+    "ally": {
+      "weight": 5,
+      "color": "#4CAF50"
+    },
+    "friend": {
+      "weight": 4,
+      "color": "#8BC34A"
+    },
+    "mentor": {
+      "weight": 8,
+      "color": "#FF9800"
+    },
+    "family": {
+      "weight": 9,
+      "color": "#E91E63"
+    },
+    "lover": {
+      "weight": 10,
+      "color": "#F44336"
+    },
+    "enemy": {
+      "weight": 7,
+      "color": "#9C27B0"
+    },
+    "rival": {
+      "weight": 6,
+      "color": "#673AB7"
+    },
+    "neutral": {
+      "weight": 2,
+      "color": "#9E9E9E"
+    },
+    "unknown": {
+      "weight": 1,
+      "color": "#607D8B"
+    }
+  }
+}
